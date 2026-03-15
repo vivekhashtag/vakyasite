@@ -23,7 +23,7 @@ export default function ContactPage() {
       });
       setSubmitted(true);
     } catch {
-      alert("Something went wrong. Please email us directly at reachvivekd@gmail.com");
+      alert("Something went wrong. Please email us directly at hello@vakya.site");
     } finally {
       setSubmitting(false);
     }
@@ -174,10 +174,10 @@ export default function ContactPage() {
               <div className="flex items-center gap-2">
                 <Mail size={16} className="text-amber" />
                 <a
-                  href="mailto:reachvivekd@gmail.com"
+                  href="mailto:hello@vakya.site"
                   className="hover:text-navy transition-colors"
                 >
-                  reachvivekd@gmail.com
+                  hello@vakya.site
                 </a>
               </div>
               <div className="flex items-center gap-2">

@@ -50,10 +50,10 @@ export function Footer() {
           {/* Contact */}
           <div>
             <a
-              href="mailto:reachvivekd@gmail.com"
+              href="mailto:hello@vakya.site"
               className="text-sm text-white/70 hover:text-white transition-colors"
             >
-              reachvivekd@gmail.com
+              hello@vakya.site
             </a>
           </div>
         </div>

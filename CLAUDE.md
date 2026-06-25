@@ -21,10 +21,10 @@
 
 ## Team
 - **Vivek Dhandapani** — Co-Founder (AI Product Development & Sales, IIT Madras, IIM Shillong, Bain, NISM)
-- **Sinchana Pramod Bangera** — Co-Founder (Operations & Subject Matter Expert, CA firm experience, NISM)
+- **Gautam Chainani** — Co-Founder (Former CHRO, JSW Group; enterprise scale & organisational strategy)
 - **Sachin Pawaskar** — Head, Computer Networks, IT Infrastructure and AI Acceleration (Cloud, AWS, AI Inferencing)
 - **Devanshi Jindal** — Head, Business Solutions (Business Understanding, Financial Services, NISM)
-- **Advisors**: Vishakha Bansal (IIM Shillong), Gautam Chainani (Former CHRO, JSW Group)
+- **Advisors**: Vishakha Bansal (IIM Shillong)
 
 ## Tech Stack
 - **Framework**: Next.js 16 (App Router) with TypeScript

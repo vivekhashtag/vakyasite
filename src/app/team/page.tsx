@@ -23,11 +23,12 @@ export default function TeamPage() {
               Built by People Who Lived the Problem
             </h1>
             <p className="mt-5 text-lg text-text-secondary max-w-3xl mx-auto">
-              Two co-founders who built AI systems and worked inside CA firms. A
-              team with deep roots in financial services, infrastructure, and
-              compliance. We did not find this problem in a market research
-              report. We found it at 11pm, staring at an 800-row Excel sheet
-              that should not exist.
+              A founding team that built AI systems for Indian financial
+              services and brings decades of enterprise leadership. A team with
+              deep roots in financial services, infrastructure, and compliance.
+              We did not find this problem in a market research report. We found
+              it at 11pm, staring at an 800-row Excel sheet that should not
+              exist.
             </p>
           </ScrollReveal>
         </div>
@@ -104,42 +105,39 @@ export default function TeamPage() {
               </div>
             </ScrollReveal>
 
-            {/* Sinchana */}
+            {/* Gautam */}
             <ScrollReveal delay={100}>
               <div className="bg-white rounded-2xl p-8 border border-navy/20 h-full">
                 <div className="w-16 h-16 rounded-full bg-amber text-white flex items-center justify-center font-[var(--font-display)] text-xl font-bold">
-                  SB
+                  GC
                 </div>
                 <h3 className="mt-4 font-[var(--font-display)] text-xl font-bold text-navy">
-                  Sinchana Pramod Bangera
+                  Gautam Chainani
                 </h3>
                 <p className="text-sm text-amber font-semibold">Co-Founder</p>
                 <p className="text-xs text-text-dim mt-1">
-                  Operations and Subject Matter Expert
+                  Former CHRO, JSW Group
                 </p>
 
                 <div className="mt-4 space-y-3 text-sm text-text-secondary leading-relaxed">
                   <p>
-                    Corporate finance professional with direct, hands-on
-                    experience inside CA firms — managing the financial
-                    preparation and compliance workflows for Indian SMEs that
-                    Vakya now automates. Expertise spans Indian accounting
-                    standards, GST, TDS, and ROC filings, built through years of
-                    practice.
+                    35+ years of corporate leadership experience across India
+                    and globally, most recently as CHRO at JSW Group. Serves on
+                    the boards of several companies.
                   </p>
                   <p>
-                    At Vakya, Sinchana leads operations and serves as the
-                    product&apos;s primary subject matter expert — ensuring every
-                    output meets the standards a practising CA would trust.
+                    Brings perspective on enterprise scale, institutional trust,
+                    and long-term business building to Vakya&apos;s growth
+                    strategy and organisational design.
                   </p>
                 </div>
 
                 <div className="mt-5 flex flex-wrap gap-1.5">
                   {[
-                    "CA Firm Operations",
-                    "Indian Accounting",
-                    "GST & TDS",
-                    "ROC Compliance",
+                    "Corporate Leadership",
+                    "Enterprise Scale",
+                    "Board Advisory",
+                    "Organisational Strategy",
                   ].map((tag) => (
                     <span
                       key={tag}
@@ -151,7 +149,7 @@ export default function TeamPage() {
                 </div>
 
                 <div className="mt-3 flex flex-wrap gap-1.5">
-                  {["NISM"].map((badge) => (
+                  {["JSW Group"].map((badge) => (
                     <span
                       key={badge}
                       className="text-[11px] bg-[#FEF3C7] text-[#92400E] px-2 py-0.5 rounded-full font-medium"
@@ -289,8 +287,8 @@ export default function TeamPage() {
               Guided by Deep Domain Expertise
             </h2>
             <p className="text-sm text-text-secondary mb-8">
-              Our advisors bring academic rigour in accounting and compliance,
-              and decades of enterprise leadership experience.
+              Academic rigour in accounting and compliance, grounding Vakya in
+              Indian financial reporting standards.
             </p>
           </ScrollReveal>
 
@@ -341,57 +339,6 @@ export default function TeamPage() {
                 <div className="mt-3">
                   <span className="text-[11px] bg-[#FEF3C7] text-[#92400E] px-2 py-0.5 rounded-full font-medium">
                     IIM Shillong
-                  </span>
-                </div>
-              </div>
-            </ScrollReveal>
-
-            {/* Gautam */}
-            <ScrollReveal delay={100}>
-              <div className="bg-white rounded-xl p-6 border border-border h-full">
-                <div className="w-12 h-12 rounded-full bg-amber text-white flex items-center justify-center font-[var(--font-display)] text-sm font-bold">
-                  GC
-                </div>
-                <h3 className="mt-3 font-[var(--font-display)] font-bold text-navy">
-                  Gautam Chainani
-                </h3>
-                <p className="text-sm text-amber font-semibold">Advisor</p>
-                <p className="text-xs text-text-dim mt-1">
-                  Former CHRO, JSW Group
-                </p>
-
-                <div className="mt-3 space-y-3 text-sm text-text-secondary leading-relaxed">
-                  <p>
-                    35+ years of corporate leadership experience across India
-                    and globally, most recently as CHRO at JSW Group. Serves on
-                    the boards of several companies.
-                  </p>
-                  <p>
-                    Brings perspective on enterprise scale, institutional trust,
-                    and long-term business building to Vakya&apos;s growth
-                    strategy and organisational design.
-                  </p>
-                </div>
-
-                <div className="mt-4 flex flex-wrap gap-1.5">
-                  {[
-                    "Corporate Leadership",
-                    "Enterprise Scale",
-                    "Board Advisory",
-                    "Organisational Strategy",
-                  ].map((tag) => (
-                    <span
-                      key={tag}
-                      className="text-xs bg-[#E8EDF5] text-navy px-2.5 py-1 rounded-full"
-                    >
-                      {tag}
-                    </span>
-                  ))}
-                </div>
-
-                <div className="mt-3">
-                  <span className="text-[11px] bg-[#FEF3C7] text-[#92400E] px-2 py-0.5 rounded-full font-medium">
-                    JSW Group
                   </span>
                 </div>
               </div>

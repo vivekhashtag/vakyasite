@@ -1,0 +1,1093 @@
+<!doctype html>
+<html lang="en-IN" data-fx="lamp papers proof marker sign pictures people buttons">
+<head>
+<meta charset="utf-8">
+<!-- The words are in this file. The looks are in css/, what moves is in js/, films and photos are in assets/. -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Books by Vakya | Books You Can Sign</title>
+<meta name="description" content="For CA firms in India. The client's papers go in. The trial balance, the profit and loss and the balance sheet come out, with proof behind every figure. What cannot be proved comes to you, with the reason.">
+<meta name="theme-color" content="#0B2E66">
+<meta property="og:title" content="Books by Vakya | Books You Can Sign">
+<meta property="og:description" content="The client's papers go in. The trial balance, the profit and loss and the balance sheet come out, with proof behind every figure.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230B2E66'/%3E%3Cg stroke='%23F5EFE3' stroke-width='7'%3E%3Cpath d='M12 18H52M12 34H52M12 48H52'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,300..800&family=Kalam:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@400;600&display=swap&text=%E0%A4%82%E0%A4%87%E0%A4%95%E0%A4%9C%E0%A4%9F%E0%A4%A4%E0%A4%AA%E0%A4%AE%E0%A4%B0%E0%A4%B2%E0%A4%BE%E0%A4%BF%E0%A5%87%E0%A5%8B%E0%A5%8D">
+<script>try{if(localStorage.getItem('vakya-theme')==='light')document.documentElement.dataset.theme='light'}catch(e){}</script>
+<link rel="preload" as="style" href="css/scenes.css">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/pages.css">
+<script>document.documentElement.dataset.page=({"home": "home", "how-it-works": "how-it-works", "proof-and-security": "proof-and-security", "pricing": "pricing", "team": "team", "request-a-demo": "request-a-demo", "p-what": "home", "p-for-me": "home", "story": "home", "mx-close": "home", "p-how": "how-it-works", "problem": "how-it-works", "flow": "how-it-works", "decoder": "how-it-works", "messages": "how-it-works", "mx-book": "how-it-works", "workflow": "how-it-works", "product": "how-it-works", "mx-thread": "proof-and-security", "proof": "proof-and-security", "p-safe": "proof-and-security", "security": "proof-and-security", "p-worth": "pricing", "faq": "pricing", "security-page": "proof-and-security", "dpdp": "proof-and-security", "match": "how-it-works"})[decodeURIComponent(location.hash.slice(1))]||"home";
+/* The 11 pm opening begins with two lines of words that are already on the page, so nobody looks at an empty screen
+   while the rest loads. Only on a fresh visit to the top of Home, and any scroll, tap or key ends it. */
+(() => {
+  const root = document.documentElement, still = matchMedia('(prefers-reduced-motion: reduce)').matches || /[?&]rm=1/.test(location.search);
+  root.dataset.landing = '';                                        // until pages.js has landed: see pages.css
+  /* the parts take their starting places unseen (js/arrive.js ends this), so nothing shows, hides and shows again */
+  if (!still) { root.dataset.arm = ''; setTimeout(() => delete root.dataset.arm, 4000); }
+  const nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0], type = nav ? nav.type : '';
+  let y = 0; try { if (type === 'reload') y = +sessionStorage.getItem('mx-y') || 0; } catch (e) {}
+  if (root.dataset.page !== 'home' || !/^#?(home|top)?$/.test(location.hash) || y > 40 || type === 'back_forward') return;
+  if (still || /[?&]noopen/.test(location.search)) return;
+  root.dataset.open = 'wait';
+  const end = () => { if (root.dataset.open === 'wait') delete root.dataset.open; };
+  setTimeout(end, 5000);                                            // if something does not load, the headline shows anyway
+  ['wheel', 'touchstart', 'keydown', 'pointerdown'].forEach(e => addEventListener(e, end, { passive: true, once: true }));
+  addEventListener('scroll', () => { if (scrollY > 8) end(); }, { passive: true });
+})();
+</script>
+<link rel="stylesheet" href="css/hover.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="pglow" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <filter id="ink" x="-10%" y="-20%" width="120%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="2.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feTurbulence type="fractalNoise" baseFrequency="2.2" numOctaves="1" seed="3" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.2 1.75" result="holes"/>
+      <feComposite in="d" in2="holes" operator="in"/>
+    </filter>
+    <symbol id="tickmark" viewBox="0 0 32 26"><path d="M3 14.5c3 2.2 5.2 4.6 7.2 8.4C14 14 20.5 6.4 29 2.5"/></symbol>
+    <symbol id="mark" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="5"><path d="M7 10H57"/><path d="M32 10V40"/><path d="M7 46H57"/><path d="M7 55H57"/></g></symbol>
+    <symbol id="plus" viewBox="0 0 20 20"><path d="M10 3v14M3 10h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="check" viewBox="0 0 20 20"><path d="M3.5 10.5l4 4 9-9.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="eye" viewBox="0 0 20 20"><path d="M1.8 10S5 4.5 10 4.5 18.2 10 18.2 10 15 15.5 10 15.5 1.8 10 1.8 10z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="10" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  </defs>
+</svg>
+
+<header class="site-head" id="top">
+  <div class="nav">
+    <a class="brand" href="#top" aria-label="Books by Vakya, home">
+      <svg aria-hidden="true"><use href="#mark"/></svg>
+      <b>Books</b><span>by Vakya</span>
+    </a>
+    <nav class="nav-rail" id="menu" aria-label="Main">
+      <span class="nav-glow" aria-hidden="true"></span><span class="nav-ind" aria-hidden="true"></span>
+      <a href="#home">Home</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#proof-and-security">Proof and Security</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#team">Team</a>
+      <a class="rail-cta" href="#request-a-demo">Request a Demo</a>
+    </nav>
+    <div class="nav-right">
+      <button class="theme-btn" type="button" aria-label="Switch to the light theme" title="Switch to the light theme"><svg viewBox="0 0 24 24" aria-hidden="true"><mask id="tb-m"><path d="M-6-6h36v36H-6z" fill="#fff"/><circle class="tb-cut" cx="12" cy="12" r="6.6" fill="#000"/></mask><g mask="url(#tb-m)"><circle class="tb-core" cx="12" cy="12" r="4.7" fill="currentColor"/></g><path class="tb-rays" d="M12 2.4v2.3M12 19.3v2.3M2.4 12h2.3M19.3 12h2.3M5.2 5.2l1.65 1.65M17.15 17.15l1.65 1.65M5.2 18.8l1.65-1.65M17.15 6.85l1.65-1.65" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+      <a class="nav-mail" href="mailto:hello@vakya.site">Write to Us</a>
+      <a class="nav-cta" href="#request-a-demo"><i aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M4.5 10h11M11 5.5l4.5 4.5-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></i>Request a Demo</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- PICTURE 1: papers in, balance sheet out -->
+<section class="pg" data-pg="home" id="p-what" aria-labelledby="hero-title">
+  <div class="wrap what">
+    <div class="what-copy">
+      <h1 class="display" id="hero-title"><span class="nw"><i>Still Doing</i></span> <span class="nw"><i>Every Client's</i></span> <span class="nw"><i>Books by Hand?</i></span></h1>
+      <p class="lede">The client's papers go in. The trial balance, the profit and loss and the balance sheet come out, with proof behind every figure.</p>
+      <p class="lede lede-2">What cannot be proved comes to you, with the reason. Nothing is guessed.</p>
+      <div class="actions"><a class="btn btn-paper" href="#request-a-demo">Request a demo</a><a class="btn btn-line" href="#how-it-works">Watch one month close</a></div>
+      <p class="hero-foot">For CA firms in India. One fee per client book. <strong>We never ask for a portal password.</strong></p>
+    </div>
+    <div class="still" role="group" aria-label="Four kinds of paper go in: the bank statement, sales bills, purchase bills and last year's accounts. A trial balance, a profit and loss and a balance sheet come out. Both sides of the balance sheet come to 1,29,400 rupees. One payment of 4,800 rupees had no bill, so it went to the CA, who approved it.">
+      <p class="lbl lbl-in">What you send</p>
+      <p class="lbl lbl-out">What you get</p>
+      <ul class="send">
+        <li class="card c-bank" data-k="bank"><b>Bank statement</b><i class="ln"><u></u><u></u><u></u></i><i class="ln"><u></u><u></u><u></u></i><i class="ln"><u></u><u></u><u></u></i></li>
+        <li class="card c-sale" data-k="sale"><b>Sales bills</b><i class="ln l2"><u></u></i><i class="ln l2 s"><u></u></i><em>&#8377;23,600</em></li>
+        <li class="card c-buy" data-k="buy"><b>Purchase bills</b><span class="hw" lang="hi">&#2346;&#2381;&#2352;&#2367;&#2306;&#2335;&#2352; &#2350;&#2352;&#2350;&#2381;&#2350;&#2340;</span><em class="hw">&#8377;4,800</em></li>
+        <li class="card c-last" data-k="last"><b>Last year's accounts</b><i class="tee"><u></u><u></u><u></u><u></u></i></li>
+      </ul>
+      <svg class="p-flow" viewBox="0 0 86 420" preserveAspectRatio="none" aria-hidden="true"><path d="M0,52 C50,52 40,205 86,205"/><path d="M0,157 C44,157 44,208 86,208"/><path d="M0,263 C44,263 44,212 86,212"/><path d="M0,368 C50,368 40,215 86,215"/></svg>
+      <div class="file">
+        <div class="fold"><span>Mira Studio, April 2026</span></div>
+        <div class="sh strip st-tb"><b>Trial balance</b><span class="ok">Both sides agree<svg><use href="#tickmark"/></svg></span></div>
+        <div class="sh strip st-pl"><b>Profit and loss</b><span class="ok">Profit 15,200<svg><use href="#tickmark"/></svg></span></div>
+        <div class="sh bs">
+          <div class="bs-h"><b>Balance sheet</b><span>30 April 2026</span></div>
+          <div class="bs-g">
+            <dl>
+              <dt class="hd">Capital and liabilities</dt>
+              <div data-of="last"><dt>Mira's capital</dt><dd>1,10,600</dd></div>
+              <div data-of="sale buy" class="late"><dt>Profit for April</dt><dd>15,200</dd></div>
+              <div data-of="sale"><dt>GST payable</dt><dd>3,600</dd></div>
+              <div class="tot late"><dt>Total</dt><dd>1,29,400</dd></div>
+            </dl>
+            <dl>
+              <dt class="hd">Assets</dt>
+              <div data-of="bank last"><dt>Bank</dt><dd>79,400</dd></div>
+              <div data-of="bank"><dt>Own deposit</dt><dd>50,000</dd></div>
+              <div class="gap" aria-hidden="true"><dt>&nbsp;</dt><dd>&nbsp;</dd></div>
+              <div class="tot late"><dt>Total</dt><dd>1,29,400</dd></div>
+            </dl>
+          </div>
+          <p class="sig"><span>For your firm</span><i></i></p>
+        </div>
+      </div>
+      <div class="held"><b>1 line for you</b><span>&#8377;4,800 to Raj Electro.<br>No bill on file.</span><em>Bill came. You approved it.<svg><use href="#tickmark"/></svg></em></div>
+    </div>
+  </div>
+  <!-- the 11 pm opening: these words show at once, the rest is in js/pictures.js -->
+  <div class="op" aria-hidden="true"><div class="op-lines"></div><div class="op-veil"></div><div class="op-say"><p>It Is 11 pm.</p><p>There <span class="sw"><span>Are</span><span>Is</span></span> <b class="op-n">800</b> <span class="sw"><span>Lines</span><span>Line</span></span> Left.</p></div></div>
+</section>
+
+<!-- PICTURE 2: two offices -->
+<section class="pg" data-pg="home" id="p-for-me" aria-labelledby="h-two">
+  <div class="wrap">
+    <h2 class="display pg-h" id="h-two">Same 11 pm. Two Offices.</h2>
+    <p class="pg-s">Drag the line. On the left the books are done by hand. On the right they are done with Books by Vakya.</p>
+    <div class="two">
+      <div class="two-a"><svg preserveAspectRatio="xMidYMid slice" role="img" aria-label="11 pm, books done by hand. A tired assistant and a CA are still at work, with a tall pile of papers, six tea glasses and a notice that says: wanted, 2 people for 8 weeks only."></svg></div>
+      <div class="two-b"><svg preserveAspectRatio="xMidYMid slice" role="img" aria-label="11 pm, with Books by Vakya. The office is dark and empty. A cat sleeps on the closed laptop. A note says: 3 lines held, clients asked, gone home."></svg></div>
+      <span class="two-t l">By hand</span><span class="two-t r">With Books by Vakya</span>
+      <div class="two-k" aria-hidden="true"><i><svg viewBox="0 0 24 24"><path d="M9 5l-6 7 6 7M15 5l6 7-6 7"/></svg></i></div>
+      <input type="range" min="0" max="100" value="50" step="any" aria-label="Drag to compare the two offices. Left is by hand, right is with Books by Vakya.">
+    </div>
+    <ul class="pains5">
+      <li class="pain"><h3>Papers Come Late, and in Pieces.</h3><p><span class="a">Email, photos, voice notes. One bill never comes.</span><span class="b">A payment with no bill is held, so you know what to ask for.</span></p></li>
+      <li class="pain"><h3>Every Line Needs a Person.</h3><p><span class="a">Read it, find the bill, split the GST, type the entry.</span><span class="b">It is matched to its bill and posted, with the proof beside it.</span></p></li>
+      <li class="pain"><h3>The Due Date Does Not Move.</h3><p><span class="a">The 7th, the 11th, the 20th. Then again next month.</span><span class="b">Your team starts with the lines that need them.</span></p></li>
+      <li class="pain"><h3>You Cannot Hire for Eight Weeks.</h3><p><span class="a">The season needs more hands. The rest of the year does not.</span><span class="b">The first round is already done. Your people review.</span></p></li>
+      <li class="pain"><h3>Your Name Is on It.</h3><p><span class="a">A year later someone asks why. The answer was in a junior's head.</span><span class="b">Every figure opens to its entry, its document and its rule.</span></p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- PICTURE 3: one month -->
+<section class="pg" data-pg="how-it-works" id="p-how" aria-labelledby="h-how">
+  <div class="wrap">
+    <div class="p-pl" id="month">
+      <h2 class="display pg-h" id="h-how">Watch One Month Close.</h2>
+      <div class="pl-stage" role="img" aria-label="Mira's papers for April go in. Each bank line is matched to its paper and written as a journal entry. One payment of 4,800 rupees has no bill, so it goes to the CA, who approves it when the bill comes. The trial balance agrees at 1,34,200 rupees, the profit is 15,200 rupees, and the balance sheet agrees at 1,29,400 rupees. The signature line is left empty.">
+        <div class="world month">
+          <div class="p-who" data-s="mira"><svg viewBox="0 0 200 200"></svg><b>Mira</b><span>your client</span></div>
+          <div class="p-who" data-s="you"><svg viewBox="0 0 200 200"></svg><b>You</b><span>the CA</span></div>
+
+          <div class="m sh bank" data-s="bank"><i class="p-src">By email</i><header><b>Bank statement</b><span>April 2026</span></header>
+            <div class="r" data-r="open"><span>01 Apr</span><span>Opening balance</span><b>1,12,400</b><em class="p-chip">Last year's accounts</em></div>
+            <div class="r" data-r="gst"><span>03 Apr</span><span>ACH / GSTPMT / MAR26</span><b>&#8722;1,800</b><em class="p-chip">GST challan</em></div>
+            <div class="r" data-r="aruna"><span>15 Apr</span><span>NEFT / ARUNA / MS042</span><b>+23,600</b><em class="p-chip">Invoice MS-042</em></div>
+            <div class="r" data-r="raj"><span>18 Apr</span><span>IMPS / RAJ ELECTRO</span><b>&#8722;4,800</b><em class="p-chip am">No bill yet</em></div>
+            <div class="r" data-r="own"><span>26 Apr</span><span>TRF / OWN A/C 7702</span><b>&#8722;50,000</b><em class="p-chip">Deposit advice</em></div>
+            <div class="r end" data-r="close"><span>30 Apr</span><span>Closing balance</span><b>79,400</b></div>
+          </div>
+          <div class="m sh pap last" data-s="last"><i class="p-src">Last year's file</i><h4>Accounts, 31 March 2026</h4><p data-l="bank"><span>Bank</span><b>1,12,400</b></p><p data-l="gst"><span>GST payable</span><b>1,800</b></p><p data-l="cap"><span>Mira's capital</span><b>1,10,600</b></p></div>
+          <div class="m sh pap chal" data-s="chal"><i class="p-src">On chat</i><h4>GST challan, March</h4><p><span>Paid</span><b>1,800</b></p></div>
+          <div class="m sh pap inv" data-s="inv"><i class="p-src">As a PDF</i><h4>Tax invoice MS-042</h4><p><span>To Aruna Textiles</span></p><p><span>Taxable</span><b>20,000</b></p><p><span>CGST and SGST</span><b>3,600</b></p><p class="sum"><span>Total</span><b>23,600</b></p></div>
+          <div class="m sh pap pass" data-s="pass"><i class="p-src">A photo</i><h4>Deposit advice</h4><p><span>Own a/c 7702</span><b>50,000</b></p></div>
+
+          <div class="m sh jour" data-s="jour"><header><b>Journal</b><span>April 2026</span></header>
+            <div class="jr jh"><span></span><span></span><b>Debit</b><b>Credit</b></div>
+            <div class="e" data-e="gst"><div class="jr"><i>03 Apr</i><span>GST payable</span><b>1,800</b><b></b></div><div class="jr cr"><i></i><span>To Bank</span><b></b><b>1,800</b></div></div>
+            <div class="e" data-e="sale"><div class="jr"><i>10 Apr</i><span>Aruna Textiles</span><b>23,600</b><b></b></div><div class="jr cr"><i></i><span>To Sales</span><b></b><b>20,000</b></div><div class="jr cr"><i></i><span>To CGST and SGST payable</span><b></b><b>3,600</b></div></div>
+            <div class="e" data-e="aruna"><div class="jr"><i>15 Apr</i><span>Bank</span><b>23,600</b><b></b></div><div class="jr cr"><i></i><span>To Aruna Textiles</span><b></b><b>23,600</b></div></div>
+            <div class="e raj" data-e="raj"><div class="jr"><i>18 Apr</i><span>Repairs and maintenance</span><b>4,800</b><b></b></div><div class="jr cr"><i></i><span>To Bank</span><b></b><b>4,800</b></div><em class="wait">18 Apr, Raj Electro. Held for you.</em></div>
+            <div class="e" data-e="own"><div class="jr"><i>26 Apr</i><span>Deposit a/c 7702</span><b>50,000</b><b></b></div><div class="jr cr"><i></i><span>To Bank</span><b></b><b>50,000</b></div></div>
+          </div>
+
+          <div class="m ask" data-s="ask"><h4>1 line for you</h4><p class="ask-l"><span>18 April, Raj Electro</span><b>&#8377;4,800</b></p>
+            <div class="ask-q"><p class="q1">No bill on file. Mira was asked on chat.</p><p class="q2">Bill came on 25 April: printer repair. Post it to Repairs and maintenance?</p></div>
+            <div class="ask-a"><span class="yes">Approve</span><span class="done"><svg><use href="#tickmark"/></svg>Approved by you</span></div></div>
+          <div class="m p-bill hw" data-s="bill" lang="hi"><b>Raj Electro</b><span>&#2346;&#2381;&#2352;&#2367;&#2306;&#2335;&#2352; &#2350;&#2352;&#2350;&#2381;&#2350;&#2340;</span><em>&#8377;4,800</em></div>
+          <div class="tap" aria-hidden="true"></div>
+
+          <div class="m sh tb" data-s="tb"><header><b>Trial balance</b><span>30 April 2026</span></header>
+            <div class="tr th"><span></span><b>Debit</b><b>Credit</b></div>
+            <div class="tr" data-t="bank" data-to="bs"><span>Bank</span><b class="roll">1,12,400|1,10,600|1,34,200|1,29,400|79,400</b><b></b></div>
+            <div class="tr" data-t="dep" data-to="bs"><span>Deposit a/c 7702</span><b class="n">50,000</b><b></b></div>
+            <div class="tr" data-t="rep" data-to="pl"><span>Repairs and maintenance</span><b class="n">4,800</b><b></b></div>
+            <div class="tr" data-t="cap" data-to="bs"><span>Mira's capital</span><b></b><b class="n">1,10,600</b></div>
+            <div class="tr" data-t="sale" data-to="pl"><span>Sales</span><b></b><b class="n">20,000</b></div>
+            <div class="tr" data-t="gst" data-to="bs"><span>CGST and SGST payable</span><b></b><b class="roll">1,800|0|3,600</b></div>
+            <div class="tr sum"><span>Total</span><b>1,34,200</b><b>1,34,200</b></div>
+            <p class="agree"><svg><use href="#tickmark"/></svg>Both sides agree</p>
+          </div>
+
+          <div class="m sh pl-s-heet" data-s="pl"><header><b>Profit and loss</b><span>April 2026</span></header>
+            <div class="pr" data-p="sale"><span>Sales</span><b>20,000</b></div>
+            <div class="pr" data-p="rep"><span>Repairs and maintenance</span><b>4,800</b></div>
+            <div class="pr sum" data-p="profit"><span>Profit for April</span><b>15,200</b></div>
+          </div>
+
+          <div class="m sh bsm" data-s="bs"><header><b>Balance sheet</b><span>30 April 2026</span></header>
+            <div class="two-side"><div><i>Capital and liabilities</i>
+              <div class="pr" data-p="cap"><span>Mira's capital</span><b>1,10,600</b></div><div class="pr" data-p="prof"><span>Profit for April</span><b>15,200</b></div><div class="pr" data-p="gst"><span>GST payable</span><b>3,600</b></div><div class="pr sum"><span>Total</span><b>1,29,400</b></div>
+            </div><div><i>Assets</i>
+              <div class="pr" data-p="bank"><span>Bank</span><b>79,400</b></div><div class="pr" data-p="dep"><span>Deposit a/c 7702</span><b>50,000</b></div><div class="pr none"><span>&nbsp;</span></div><div class="pr sum"><span>Total</span><b>1,29,400</b></div>
+            </div></div>
+            <p class="signs"><span>For your firm</span><i></i></p>
+            <svg class="pen" viewBox="0 0 160 160" aria-hidden="true"><g transform="translate(14 146) rotate(-45)"><path d="M0,0 L26,-7 L30,0 L26,7Z" fill="#EBB54D"/><path d="M2,0 H20" stroke="#7A4F2F" stroke-width="1.6"/><path d="M26,-7.5 L46,-10 V10 L26,7.5Z" fill="#0F3B3C"/><rect x="46" y="-10.5" width="6" height="21" fill="#EBB54D"/><path d="M52,-11 H168 a11,11 0 0 1 0,22 H52Z" fill="#0D6E78"/><rect x="98" y="-11.500" width="5" height="23" fill="#EBB54D"/><path d="M103,-15 h58 a3,3 0 0 1 0,6 h-58z" fill="#EBB54D"/><path d="M56,-6 H164" stroke="#5FB3AE" stroke-width="2.4" stroke-linecap="round" opacity=".7"/></g></svg>
+          </div>
+        </div>
+      </div>
+      <div class="pl-say"><h3 class="pl-t"></h3><p class="pl-s"></p></div>
+      <div class="pl-bar"><button type="button" class="pl-go" data-s="play"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="i-play" d="M6 3.5l10.5 6.5L6 16.5z"/><path class="i-pause" d="M5 3.5h3.5v13H5zM11.5 3.5H15v13h-3.5z"/></svg><span>Play</span></button><ol class="pl-rail"></ol></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section class="section section-rule" data-pg="how-it-works" id="problem" aria-labelledby="problem-title">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <h2 class="display" id="problem-title">The Money Arrived. What Was It For?</h2>
+        <p class="copy">A bank statement says ₹23,600 came in. To close the books, someone still has to find the invoice, split out the GST and mark the customer's balance as paid.</p>
+        <p class="copy">Now do that for every line, for every client. Software collects the documents and software files the return. The work in between is still a person.</p>
+      </div>
+      <div class="compare">
+        <div class="compare-top">
+          <p class="credit"><b>NEFT / ARUNA / MS042</b>15 April, credit of <em>₹23,600</em></p>
+          <div class="seg" role="group" aria-label="Show how this credit is handled">
+            <button type="button" aria-pressed="true" data-view="hand">By hand</button>
+            <button type="button" aria-pressed="false" data-view="vakya">With Books by Vakya</button>
+          </div>
+        </div>
+        <div class="compare-body" aria-live="polite">
+          <div class="byhand" data-pane="hand">
+            <ol>
+              <li>Open the statement PDF and read the narration.</li>
+              <li>Search the sales register for ₹23,600.</li>
+              <li>Find invoice MS-042 in the client's folder or chat.</li>
+              <li>Split ₹20,000 of sales from ₹3,600 of GST.</li>
+              <li>Post the receipt against Aruna Textiles.</li>
+              <li>Tick it on the printout and move to the next line.</li>
+            </ol>
+            <p class="cost">About 200 hours a year of this, for every client.</p>
+          </div>
+          <div class="withv" data-pane="vakya" hidden>
+            <div class="slip">
+              <p class="k">Matched</p>
+              <p>Customer, reference and amount all agree with invoice MS-042.</p>
+            </div>
+            <div class="slip">
+              <p class="k">Posted, 15 Apr</p>
+              <div class="jl"><span>Bank</span><span>23,600.00</span><span></span><span>Aruna Textiles</span><span></span><span>23,600.00</span></div>
+            </div>
+            <div class="slip">
+              <p class="k">Evidence kept</p>
+              <p>Statement line of 15 April, invoice MS-042 page 1, and the rule that was applied.</p>
+            </div>
+            <p class="cost">Your team looks only at the lines that could not be proved.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="facts one">
+      <div>
+        <div class="viz" aria-hidden="true"><div class="days"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><i style="--n:5"></i><i style="--n:6"></i><i style="--n:7"></i><i style="--n:8"></i><i style="--n:9"></i><i style="--n:10"></i><i style="--n:11"></i><i style="--n:12"></i><i style="--n:13"></i><i style="--n:14"></i><i style="--n:15"></i><i style="--n:16"></i><i style="--n:17"></i><i style="--n:18"></i><i style="--n:19"></i><i style="--n:20"></i><i style="--n:21"></i><i style="--n:22"></i><i style="--n:23"></i><i style="--n:24"></i></div></div>
+        <b data-count="200" data-suffix=" hrs">200 hrs</b><span>of reading, matching and posting a year, for each client's books.</span>
+        <p class="key">Each square is an 8-hour working day: 25 a year, per client.</p>
+      </div>
+    </div>
+    <!-- A CA's year: stays hidden until all 48 dates have been checked -->
+    <div class="year" id="ca-year" hidden>
+      <h3>Every Due Date Needs Closed Books First.</h3>
+      <div class="yr-strip" id="yr-strip" role="slider" tabindex="0" aria-label="Statutory due dates, April 2026 to March 2027" aria-valuemin="1" aria-valuemax="48" aria-valuenow="1"></div>
+      <p class="yr-say" id="yr-say" aria-hidden="true"></p>
+      <p class="src">Statutory dates for a monthly GST filer in 2026-27, before any extension. The colour deepens with the number of dates in that week.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FILM: ONE NIGHT, TOLD TWICE -->
+<section class="section section-rule" data-pg="home" id="story" aria-labelledby="story-title">
+  <div class="wrap">
+    <div class="story-head">
+      <h2 class="display" id="story-title">One Night in a CA Firm, Told Twice.</h2>
+      <p class="copy" style="margin-top:1.2rem">Mira's bank wants her April books by morning. Rohan, an articled assistant, closes them first with other software, then again with Books by Vakya.</p>
+    </div>
+    <figure class="film film-stage" data-film="story" data-sound aria-label="Film: one night in a CA firm, first with other software, then with Books by Vakya">
+      <div class="seg film-chs" role="group" aria-label="Jump to a part of the film"><button type="button" class="film-ch" data-t="0" aria-pressed="true">Other software</button><button type="button" class="film-ch" data-t="50" aria-pressed="false">With Books by Vakya</button></div>
+      <div class="film-box">
+        <video muted playsinline preload="none" aria-label="Film: one night in a CA firm, first with other software, then with Books by Vakya" data-src-1080="assets/films/story-16x9.mp4" data-src-720="assets/films/story-16x9-720.mp4" data-tall-720="assets/films/story-9x16-720.mp4" data-poster="assets/films/story-16x9.webp" data-tall-poster="assets/films/story-9x16.webp">
+          <track kind="captions" srclang="en" label="English" src="data:text/vtt;base64,V0VCVlRUCgoxCjAwOjAwOjAwLjIwMCAtLT4gMDA6MDA6MDMuMDAwCk1pcmE6IFRoZSBiYW5rIHdhbnRzIG15IEFwcmlsIGJvb2tzIHRvbW9ycm93IG1vcm5pbmcuIEl0IGlzIGZvciBteSBsb2FuLgoKMgowMDowMDowMy4wMDAgLS0+IDAwOjAwOjA1LjgwMApSb2hhbjogVG9tb3Jyb3c/IEkgaGF2ZSB0d2VsdmUgY2xpZW50IGZpbGVzIG9wZW4gdG9uaWdodC4KCjMKMDA6MDA6MDUuODAwIC0tPiAwMDowMDowOC42MDAKNjozMCBwbSwgd2l0aCBvdGhlciBzb2Z0d2FyZS4gTWlyYSdzIHBhcGVycyBhcmUgc3ByZWFkIG92ZXIgZW1haWwgYW5kIGNoYXQuIFJvaGFuIG9wZW5zIHRoZSBzb2Z0d2FyZSBhbmQgc3RhcnRzLgoKNAowMDowMDowOC44MDAgLS0+IDAwOjAwOjEzLjUwMApSb2hhbjogVGhlIGxpbmVzIGFyZSBpbi4gTm93IEkgaGF2ZSB0byB0ZWxsIGl0IHRoZSBsZWRnZXIgZm9yIGVhY2ggb25lLgoKNQowMDowMDoxMy41MDAgLS0+IDAwOjAwOjE4LjIwMAo3OjQ1IHBtLiBUaGUgc29mdHdhcmUgYnJpbmdzIHRoZSBiYW5rIGxpbmVzIGluLiBSb2hhbiBzdGlsbCBwaWNrcyB0aGUgYWNjb3VudCBmb3IgZWFjaCBvbmUuCgo2CjAwOjAwOjE4LjQwMCAtLT4gMDA6MDA6MjMuMzUwClJvaGFuOiBBIHBob3RvIG9mIGEgaGFuZHdyaXR0ZW4gYmlsbCwgaW4gSGluZGkuIEkgd2lsbCB0eXBlIHRoaXMgb25lIG15c2VsZi4KCjcKMDA6MDA6MjMuMzUwIC0tPiAwMDowMDoyOC4zMDAKMTA6MjAgcG0uIFRoZSBiaWxsIGlzIGhhbmR3cml0dGVuLCBpbiBIaW5kaS4gUm9oYW4gcmVhZHMgaXQgYW5kIHR5cGVzIGl0IGluLgoKOAowMDowMDoyOC41MDAgLS0+IDAwOjAwOjMzLjcwMApSb2hhbjogRmlmdHkgdGhvdXNhbmQsIHRyYW5zZmVyLi4uIG9mZmljZSBleHBlbnNlcy4gU2F2ZS4gTmV4dC4KCjkKMDA6MDA6MzMuNzAwIC0tPiAwMDowMDozOC45MDAKMToxNSBhbS4gSXQgd2FzIE1pcmEncyBtb25leSBnb2luZyB0byB0aGUgc3R1ZGlvJ3Mgb3duIGRlcG9zaXQsIG5vdCBhbiBleHBlbnNlLiBUaGUgc29mdHdhcmUgc2F2ZXMgaXQsIGJlY2F1c2UgZGViaXQgZXF1YWxzIGNyZWRpdC4KCjEwCjAwOjAwOjM5LjEwMCAtLT4gMDA6MDA6NDQuNTUwCk5hbmRpbmk6IFRoZSBiYW5rIHdpbGwgc2VlIGEgbG9zcyBvZiDigrkzNCw4MDAuIFdoeSBpcyDigrk1MCwwMDAgaW4gb2ZmaWNlIGV4cGVuc2VzPyBSb2hhbjogSSBkb24ndCByZW1lbWJlciwgbWEnYW0uIEl0IHdhcyBwYXN0IG9uZS4KCjExCjAwOjAwOjQ0LjU1MCAtLT4gMDA6MDA6NTAuMDAwCk5leHQgbW9ybmluZy4gVGhlIGVudHJ5IGlzIHRoZXJlLCBidXQgdGhlIHJlYXNvbiB3YXMgb25seSBpbiBSb2hhbidzIGhlYWQuIE5hbmRpbmkgY2hlY2tzIGV2ZXJ5IGxpbmUgYWdhaW4uCgoxMgowMDowMDo1MC4yMDAgLS0+IDAwOjAwOjUyLjgwMApOb3cgdGhlIHNhbWUgZXZlbmluZyBhZ2Fpbiwgd2l0aCBCb29rcyBieSBWYWt5YS4KCjEzCjAwOjAwOjUzLjAwMCAtLT4gMDA6MDA6NTUuODAwCk1pcmE6IFRoZSBiYW5rIHdhbnRzIG15IEFwcmlsIGJvb2tzIHRvbW9ycm93IG1vcm5pbmcuIEl0IGlzIGZvciBteSBsb2FuLgoKMTQKMDA6MDA6NTUuODAwIC0tPiAwMDowMDo1OC42MDAKUm9oYW46IFlvdXIgc3RhdGVtZW50IGFuZCBiaWxscyBhcmUgYWxyZWFkeSBpbi4gTGV0IG1lIGxvb2suCgoxNQowMDowMDo1OC42MDAgLS0+IDAwOjAxOjAxLjQwMAo2OjMwIHBtLCB3aXRoIEJvb2tzIGJ5IFZha3lhLiBFdmVyeXRoaW5nIE1pcmEgc2VudCBpbiBBcHJpbCB3ZW50IGluIGFzIGl0IGNhbWUuCgoxNgowMDowMTowMS42MDAgLS0+IDAwOjAxOjA2LjMwMApSb2hhbjogSXQgZm91bmQgdGhlIGludm9pY2UuIEkgb25seSBoYXZlIHRvIHJlYWQgaXQuCgoxNwowMDowMTowNi4zMDAgLS0+IDAwOjAxOjExLjAwMAo2OjQwIHBtLiBQYXJ0eSwgcmVmZXJlbmNlIGFuZCBhbW91bnQgYWdyZWUgd2l0aCB0aGUgaW52b2ljZSwgc28gdGhlIGxpbmUgaXMgcG9zdGVkLiBUaGUgaW52b2ljZSBzdGF5cyB3aXRoIGl0LgoKMTgKMDA6MDE6MTEuMjAwIC0tPiAwMDowMToxNi4xNTAKUm9oYW46IEl0IHJlYWQgdGhlIEhpbmRpLCBhbmQgZm91bmQgdGhlIHBheW1lbnQgaXQgYmVsb25ncyB0by4KCjE5CjAwOjAxOjE2LjE1MCAtLT4gMDA6MDE6MjEuMTAwCjY6NTAgcG0uIOKCuTQsMjAwIGFuZCDigrk2MDAgbWFrZSDigrk0LDgwMCwgdGhlIHNhbWUgYXMgdGhlIHBheW1lbnQuIE5vIEdTVElOLCBzbyBubyBpbnB1dCB0YXggY3JlZGl0IGlzIHRha2VuLgoKMjAKMDA6MDE6MjEuMzAwIC0tPiAwMDowMToyNi41MDAKUm9oYW46IE93biBkZXBvc2l0LCBub3QgYW4gZXhwZW5zZS4gVGhyZWUgbGluZXMgbGVmdCBpbiB0d2VsdmUgZmlsZXMuIEdvb2QgbmlnaHQhCgoyMQowMDowMToyNi41MDAgLS0+IDAwOjAxOjMxLjcwMAo3OjA1IHBtLiBUaGUgdHJhbnNmZXIgbWF0Y2hlcyB0aGUgc3R1ZGlvJ3MgZGVwb3NpdCBhY2NvdW50LiBMaW5lcyB3aXRoIG5vIHByb29mIHdhaXQgZm9yIGEgcGVyc29uLCB3aXRoIHRoZSByZWFzb24uCgoyMgowMDowMTozMS45MDAgLS0+IDAwOjAxOjM3LjM1MApOYW5kaW5pOiBFdmVyeSBmaWd1cmUgb3BlbnMgdG8gaXRzIHBhcGVyLiBJIGhhdmUgY2hlY2tlZCB0aGVtLCBhbmQgSSBjYW4gc2lnbi4gUm9oYW46IE1hJ2FtLCBjYW4gSSBzaXQgaW4gb24gdGhlIGF1ZGl0IHRvZGF5PwoKMjMKMDA6MDE6MzcuMzUwIC0tPiAwMDowMTo0Mi44MDAKTmV4dCBtb3JuaW5nLiBBcHJpbCBzaG93cyBhIHByb2ZpdCBvZiDigrkxNSwyMDAuIE1pcmEncyBiYW5rIGdldHMgdGhlIGJvb2tzIG9uIHRpbWUuCg==">
+          <track kind="captions" srclang="hi-Latn" label="Hinglish" src="data:text/vtt;base64,V0VCVlRUCgoxCjAwOjAwOjAwLjIwMCAtLT4gMDA6MDA6MDMuMDAwCk1pcmE6IEJhbmsga28ga2FsIHN1YmFoIHRhayBtZXJpIEFwcmlsIGtpIGJvb2tzIGNoYWhpeWUuIExvYW4ga2UgbGl5ZSBoYWkuCgoyCjAwOjAwOjAzLjAwMCAtLT4gMDA6MDA6MDUuODAwClJvaGFuOiBLYWw/IEFhaiByYWF0IG1lcmUgcGFhcyBiYWFyYWggY2xpZW50IGZpbGVzIGtodWxpIGhhaW4uCgozCjAwOjAwOjA1LjgwMCAtLT4gMDA6MDA6MDguNjAwClNoYWFtIDY6MzAsIG90aGVyIHNvZnR3YXJlIGtlIHNhYXRoLiBNaXJhIGtlIHBhcGVycyBlbWFpbCBhdXIgY2hhdCBtZWluIGJpa2hyZSBoYWluLiBSb2hhbiBzb2Z0d2FyZSBraG9sa2FyIHNodXJ1IGthcnRhIGhhaS4KCjQKMDA6MDA6MDguODAwIC0tPiAwMDowMDoxMy41MDAKUm9oYW46IExpbmVzIGFhIGdheWkuIEFiIGhhciBlayBrYSBsZWRnZXIgbXVqaGUgYmF0YW5hIGhhaS4KCjUKMDA6MDA6MTMuNTAwIC0tPiAwMDowMDoxOC4yMDAKU2hhYW0gNzo0NS4gU29mdHdhcmUgYmFuayBraSBsaW5lcyBsZSBhYXRhIGhhaS4gUGFyIGhhciBlayBrYSBhY2NvdW50IGFiIGJoaSBSb2hhbiBjaHVudGEgaGFpLgoKNgowMDowMDoxOC40MDAgLS0+IDAwOjAwOjIzLjM1MApSb2hhbjogSGFhdGggc2UgbGlraGUgSGluZGkgYmlsbCBraSBwaG90by4gWWVoIG1haW4ga2h1ZCB0eXBlIGthcnVuZ2EuCgo3CjAwOjAwOjIzLjM1MCAtLT4gMDA6MDA6MjguMzAwClJhYXQgMTA6MjAuIEJpbGwgaGFhdGggc2UgbGlraGEgaGFpLCBIaW5kaSBtZWluLiBSb2hhbiBwYWRoa2FyIHR5cGUga2FydGEgaGFpLgoKOAowMDowMDoyOC41MDAgLS0+IDAwOjAwOjMzLjcwMApSb2hhbjogUGFjaGFhcyBoYXphYXIsIHRyYW5zZmVyLi4uIG9mZmljZSBleHBlbnNlcy4gU2F2ZS4gTmV4dC4KCjkKMDA6MDA6MzMuNzAwIC0tPiAwMDowMDozOC45MDAKUmFhdCAxOjE1LiBZZWggTWlyYSBrYSBwYWlzYSBzdHVkaW8ga2UgYXBuZSBkZXBvc2l0IG1laW4gZ2F5YSB0aGEsIGtoYXJjaGEgbmFoaSB0aGEuIFNvZnR3YXJlIHBoaXIgYmhpIHNhdmUga2FydGEgaGFpLCBreXVua2kgZGViaXQgYXVyIGNyZWRpdCBiYXJhYmFyIGhhaW4uCgoxMAowMDowMDozOS4xMDAgLS0+IDAwOjAwOjQ0LjU1MApOYW5kaW5pOiBCYW5rIGtvIOKCuTM0LDgwMCBrYSBsb3NzIGRpa2hlZ2EuIOKCuTUwLDAwMCBvZmZpY2UgZXhwZW5zZXMgbWVpbiBreXVuIGhhaT8gUm9oYW46IFlhYWQgbmFoaSBtYSdhbS4gUmFhdCBrZSBlayBiYWogZ2F5ZSB0aGUuCgoxMQowMDowMDo0NC41NTAgLS0+IDAwOjAwOjUwLjAwMApBZ2xpIHN1YmFoLiBFbnRyeSBoYWksIHBhciB3YWphaCBzaXJmIFJvaGFuIGtlIGRpbWFhZyBtZWluIHRoaS4gTmFuZGluaSBoYXIgbGluZSBwaGlyIHNlIGNoZWNrIGthcnRpIGhhaW4uCgoxMgowMDowMDo1MC4yMDAgLS0+IDAwOjAwOjUyLjgwMApBYiB3YWhpIHNoYWFtIHBoaXIgc2UsIEJvb2tzIGJ5IFZha3lhIGtlIHNhYXRoLgoKMTMKMDA6MDA6NTMuMDAwIC0tPiAwMDowMDo1NS44MDAKTWlyYTogQmFuayBrbyBrYWwgc3ViYWggdGFrIG1lcmkgQXByaWwga2kgYm9va3MgY2hhaGl5ZS4gTG9hbiBrZSBsaXllIGhhaS4KCjE0CjAwOjAwOjU1LjgwMCAtLT4gMDA6MDA6NTguNjAwClJvaGFuOiBBYXBrYSBzdGF0ZW1lbnQgYXVyIGJpbGxzIHBlaGxlIHNlIGFhIGNodWtlIGhhaW4uIE1haW4gZGVraHRhIGhvb24uCgoxNQowMDowMDo1OC42MDAgLS0+IDAwOjAxOjAxLjQwMApTaGFhbSA2OjMwLCBCb29rcyBieSBWYWt5YSBrZSBzYWF0aC4gTWlyYSBuZSBBcHJpbCBtZWluIGpvIGJoZWphLCB3b2ggYWF0ZSBoaSBhbmRhciBjaGFsYSBnYXlhLgoKMTYKMDA6MDE6MDEuNjAwIC0tPiAwMDowMTowNi4zMDAKUm9oYW46IElzbmUgaW52b2ljZSBraHVkIGRob29uZGggbGl5YS4gTXVqaGUgYmFzIHBhZGhuYSBoYWkuCgoxNwowMDowMTowNi4zMDAgLS0+IDAwOjAxOjExLjAwMApTaGFhbSA2OjQwLiBQYXJ0eSwgcmVmZXJlbmNlIGF1ciBhbW91bnQgaW52b2ljZSBzZSBtaWx0ZSBoYWluLCBpc2xpeWUgbGluZSBwb3N0IGhvdGkgaGFpLiBJbnZvaWNlIHNhYXRoIG1laW4gcmVodGEgaGFpLgoKMTgKMDA6MDE6MTEuMjAwIC0tPiAwMDowMToxNi4xNTAKUm9oYW46IElzbmUgSGluZGkgcGFkaCBsaSwgYXVyIHdvaCBwYXltZW50IGJoaSBkaG9vbmRoIGxpeWEgamlza2EgeWVoIGJpbGwgaGFpLgoKMTkKMDA6MDE6MTYuMTUwIC0tPiAwMDowMToyMS4xMDAKU2hhYW0gNjo1MC4g4oK5NCwyMDAgYXVyIOKCuTYwMCBtaWxrYXIg4oK5NCw4MDAsIHBheW1lbnQgaml0bmEgaGkuIEdTVElOIG5haGkgaGFpLCBpc2xpeWUgaW5wdXQgdGF4IGNyZWRpdCBuYWhpIGxpeWEgamFhdGEuCgoyMAowMDowMToyMS4zMDAgLS0+IDAwOjAxOjI2LjUwMApSb2hhbjogQXBuYSBkZXBvc2l0IGhhaSwga2hhcmNoYSBuYWhpLiBCYWFyYWggZmlsZXMgbWVpbiBzaXJmIHRlZW4gbGluZXMgYmFha2kuIEdvb2QgbmlnaHQhCgoyMQowMDowMToyNi41MDAgLS0+IDAwOjAxOjMxLjcwMApTaGFhbSA3OjA1LiBUcmFuc2ZlciBzdHVkaW8ga2UgZGVwb3NpdCBhY2NvdW50IHNlIG1hdGNoIGhvdGEgaGFpLiBKaW4gbGluZXMga2Egc2Fib290IG5haGksIHdvaCB3YWphaCBrZSBzYWF0aCBlayBpbnNhYW4ga2EgaW50ZXphYXIga2FydGkgaGFpbi4KCjIyCjAwOjAxOjMxLjkwMCAtLT4gMDA6MDE6MzcuMzUwCk5hbmRpbmk6IEhhciBmaWd1cmUgYXBuZSBrYWFnYXogdGFrIGtodWx0YSBoYWkuIE1haW5lIGNoZWNrIGthciBsaXlhLCBtYWluIHNpZ24ga2FyIHNha3RpIGhvb24uIFJvaGFuOiBNYSdhbSwga3lhIG1haW4gYWFqIGF1ZGl0IG1laW4gYmFpdGggc2FrdGEgaG9vbj8KCjIzCjAwOjAxOjM3LjM1MCAtLT4gMDA6MDE6NDIuODAwCkFnbGkgc3ViYWguIEFwcmlsIG1laW4g4oK5MTUsMjAwIGthIHByb2ZpdCBoYWkuIE1pcmEga2UgYmFuayBrbyBib29rcyB0aW1lIHBhciBtaWwgamFhdGkgaGFpbi4K">
+        </video>
+        <button class="film-go" type="button"><svg viewBox="0 0 18 20" aria-hidden="true"><path d="M1 1l16 9-16 9z"/></svg>Watch the film</button>
+      </div>
+      <p class="film-cap">1 minute 43 seconds, with music and sound. The captions carry every line.</p>
+      <div class="film-bar">
+        <button class="film-play" type="button">Play</button>
+        <input class="film-seek" type="range" min="0" max="1000" value="0" aria-label="Position in the film">
+        <button class="film-snd" type="button" aria-pressed="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="sp" d="M2.5 7.4h3.2L10 3.8v12.4l-4.3-3.6H2.5z"/><path class="w" d="M13 7.2a4 4 0 0 1 0 5.6M15.4 4.9a7.2 7.2 0 0 1 0 10.2"/><path class="x" d="M13.2 7.6l4.6 4.8M17.8 7.6l-4.6 4.8"/></svg><span class="snd-t">Sound</span></button>
+        <div class="film-langs" role="group" aria-label="Caption language"><button class="film-lang" type="button" data-lang="en" aria-pressed="true">English</button><button class="film-lang" type="button" data-lang="hi" aria-pressed="false" lang="hi-Latn">Hinglish</button></div>
+      </div>
+      <div class="film-map" role="group" aria-label="Jump to a moment on either night">
+        <span class="fm-k" aria-hidden="true"></span><span class="fm-k a">Other software</span><span class="fm-k b">With Books by Vakya</span>
+        <span class="fm-m">The Call</span><button type="button" class="fm-t a" data-t="0" data-u="8.6" aria-label="Other software, 6:30 pm: The Call">6:30 pm</button><button type="button" class="fm-t b" data-t="52.8" data-u="61.4" aria-label="With Books by Vakya, 6:30 pm: The Call">6:30 pm</button>
+        <span class="fm-m">The Bank Lines</span><button type="button" class="fm-t a" data-t="8.6" data-u="18.2" aria-label="Other software, 7:45 pm: The Bank Lines">7:45 pm</button><button type="button" class="fm-t b" data-t="61.4" data-u="71" aria-label="With Books by Vakya, 6:40 pm: The Bank Lines">6:40 pm</button>
+        <span class="fm-m">The Hindi Bill</span><button type="button" class="fm-t a" data-t="18.2" data-u="28.3" aria-label="Other software, 10:20 pm: The Hindi Bill">10:20 pm</button><button type="button" class="fm-t b" data-t="71" data-u="81.1" aria-label="With Books by Vakya, 6:50 pm: The Hindi Bill">6:50 pm</button>
+        <span class="fm-m">The ₹50,000</span><button type="button" class="fm-t a" data-t="28.3" data-u="38.9" aria-label="Other software, 1:15 am: The ₹50,000">1:15 am</button><button type="button" class="fm-t b" data-t="81.1" data-u="91.7" aria-label="With Books by Vakya, 7:05 pm: The ₹50,000">7:05 pm</button>
+        <span class="fm-m">The Question</span><button type="button" class="fm-t a" data-t="38.9" data-u="50" aria-label="Other software, 10:00 am: The Question">10:00 am</button><button type="button" class="fm-t b" data-t="91.7" data-u="104" aria-label="With Books by Vakya, 10:00 am: The Question">10:00 am</button>
+      </div>
+      <p class="src">The people, times and figures in this film are made up.</p>
+    </figure>
+  </div>
+</section>
+
+<section class="section section-rule" data-pg="how-it-works" id="flow" aria-labelledby="flow-title">
+  <div class="wrap">
+    <div class="match rv" id="match">
+      <div class="match-head">
+        <h2 class="display" id="flow-title">One Line, Proved.</h2>
+        <p class="copy">Four checks join the &#8377;23,600 credit to invoice MS-042. All four must pass before anything is posted.</p>
+      </div>
+      <div class="mgrid">
+      <div class="mc bank top"><span class="k">Bank statement line</span><strong>15 Apr, NEFT / ARUNA / MS042</strong></div>
+      <div class="mid top"><span>Four checks</span></div>
+      <div class="mc inv top"><span class="k">Tax invoice</span><strong>MS-042, Aruna Textiles</strong></div>
+      <div class="mc bank" data-k="1"><span class="k">Amount<span class="tm" data-tm="B" data-trace="B: agreed to bank statement, Mira Studio, 15 Apr line" role="img" aria-label="B: agreed to bank statement, Mira Studio, 15 Apr line" tabindex="0">B</span></span><b>+23,600.00</b></div>
+      <div class="mrow" data-k="1" style="--k:1"><span class="ln"><i></i></span><span class="chip"><svg viewBox="0 0 32 26" aria-hidden="true"><path d="M3 14.5c3 2.2 5.2 4.6 7.2 8.4C14 14 20.5 6.4 29 2.5"/></svg><span class="cl">Amount matches</span></span></div>
+      <div class="mc inv" data-k="1"><span class="k">Total<span class="tm" data-tm="✓" data-trace="✓: agreed to the document, invoice MS-042, total ₹23,600.00" role="img" aria-label="✓: agreed to the document, invoice MS-042, total ₹23,600.00" tabindex="0">✓</span></span><b>&#8377;23,600.00</b></div>
+      <div class="mc bank" data-k="2"><span class="k">Party<span class="tm" data-tm="B" data-trace="B: agreed to bank statement, Mira Studio, 15 Apr line" role="img" aria-label="B: agreed to bank statement, Mira Studio, 15 Apr line" tabindex="0">B</span></span><b>ARUNA</b></div>
+      <div class="mrow" data-k="2" style="--k:2"><span class="ln"><i></i></span><span class="chip"><svg viewBox="0 0 32 26" aria-hidden="true"><path d="M3 14.5c3 2.2 5.2 4.6 7.2 8.4C14 14 20.5 6.4 29 2.5"/></svg><span class="cl">Same customer</span></span></div>
+      <div class="mc inv" data-k="2"><span class="k">Billed to<span class="tm" data-tm="✓" data-trace="✓: agreed to the document, invoice MS-042, billed to Aruna Textiles" role="img" aria-label="✓: agreed to the document, invoice MS-042, billed to Aruna Textiles" tabindex="0">✓</span></span><b>Aruna Textiles</b></div>
+      <div class="mc bank" data-k="3"><span class="k">Reference<span class="tm" data-tm="B" data-trace="B: agreed to bank statement, Mira Studio, 15 Apr line" role="img" aria-label="B: agreed to bank statement, Mira Studio, 15 Apr line" tabindex="0">B</span></span><b>MS042</b></div>
+      <div class="mrow" data-k="3" style="--k:3"><span class="ln"><i></i></span><span class="chip"><svg viewBox="0 0 32 26" aria-hidden="true"><path d="M3 14.5c3 2.2 5.2 4.6 7.2 8.4C14 14 20.5 6.4 29 2.5"/></svg><span class="cl">Invoice number quoted</span></span></div>
+      <div class="mc inv" data-k="3"><span class="k">Invoice no.<span class="tm" data-tm="✓" data-trace="✓: agreed to the document, invoice MS-042, its own number" role="img" aria-label="✓: agreed to the document, invoice MS-042, its own number" tabindex="0">✓</span></span><b>MS-042</b></div>
+      <div class="mc bank end" data-k="4"><span class="k">Date<span class="tm" data-tm="B" data-trace="B: agreed to bank statement, Mira Studio, 15 Apr line" role="img" aria-label="B: agreed to bank statement, Mira Studio, 15 Apr line" tabindex="0">B</span></span><b>15 Apr 2026</b></div>
+      <div class="mrow" data-k="4" style="--k:4"><span class="ln"><i></i></span><span class="chip"><svg viewBox="0 0 32 26" aria-hidden="true"><path d="M3 14.5c3 2.2 5.2 4.6 7.2 8.4C14 14 20.5 6.4 29 2.5"/></svg><span class="cl">Paid after the invoice</span></span></div>
+      <div class="mc inv end" data-k="4"><span class="k">Invoice date<span class="tm" data-tm="✓" data-trace="✓: agreed to the document, invoice MS-042, dated 10 Apr 2026" role="img" aria-label="✓: agreed to the document, invoice MS-042, dated 10 Apr 2026" tabindex="0">✓</span></span><b>10 Apr 2026</b></div>
+      <div class="mres">
+        <span class="stamp">Proved<small>4 of 4 checks</small></span>
+        <p>Posted against invoice MS-042. <span class="tm on-d" data-tm="T" data-trace="T: traced to the ledger, Aruna Textiles, 15 Apr" role="img" aria-label="T: traced to the ledger, Aruna Textiles, 15 Apr" tabindex="0">T</span> The four checks are kept with the entry, so you can see why.</p>
+        <button class="m-replay" type="button">Replay</button>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- DECODER -->
+<section class="section section-rule" data-pg="how-it-works" id="decoder" aria-labelledby="dec-title">
+  <div class="wrap">
+    <h2 class="display" id="dec-title">Paste a Narration. See What We Read.</h2>
+    <p class="copy" style="margin-top:1.2rem">Most of the books start as bank narrations like these. Written rules split it into parts. Anything they cannot read says so, and goes to a person.</p>
+    <div class="dec">
+      <span class="dec-k" id="dec-k">Sample narrations in common bank formats</span>
+      <div class="dec-chips" role="group" aria-labelledby="dec-k">
+        <button type="button" aria-pressed="false">ACH / GSTPMT / MAR26</button>
+        <button type="button" aria-pressed="false">NEFT / ARUNA / MS042</button>
+        <button type="button" aria-pressed="false">IMPS / RAJ ELECTRO</button>
+        <button type="button" aria-pressed="false">TRF / OWN A/C 7702</button>
+        <button type="button" aria-pressed="false">UPI / 412398765432 / SHARMA STATIONERS / sharmastationers@upi / Office supplies</button>
+        <button type="button" aria-pressed="false">NACH DR / LOAN EMI / LN0045217</button>
+      </div>
+      <form novalidate>
+        <label for="dec-in">Or paste one line from a bank statement</label>
+        <input id="dec-in" type="text" maxlength="300" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="UPI-NAME-name@bank-ABCD0001234-412398765432">
+        <button class="btn btn-paper" type="submit">Read this line</button>
+        <p class="priv">Safe to try: what you paste is read in your own browser. It is never sent to us.</p>
+      </form>
+      <div class="dec-paper" aria-live="polite">
+        <ol class="dec-parts" aria-label="Parts of the narration"></ol>
+        <div class="dec-end" data-s="empty">
+          <span class="stamp" hidden>Held for CA<small>Not posted</small></span>
+          <p><span class="dec-why"></span><span class="dec-extra"></span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FILM: A CLIENT'S MONTH -->
+<section class="section section-rule" data-pg="how-it-works" id="messages" aria-labelledby="msg-title">
+  <div class="wrap">
+    <h2 class="display" id="msg-title">A Month of Client Messages, Sorted into Evidence.</h2>
+    <p class="copy" style="margin-top:1.2rem">An invoice, a voice note, a photo of a bill, a file called FINAL_final2. Each one is kept for what it can prove.</p>
+    <figure class="film" data-film="chat" data-sound aria-label="Film: a month of messages from Mira Studio, a sample client, and what each one proves">
+      <div class="film-box">
+        <video muted playsinline preload="none" aria-label="Film: a month of messages from Mira Studio, a sample client, and what each one proves" data-src-1080="assets/films/chat-16x9.mp4" data-src-720="assets/films/chat-16x9-720.mp4" data-tall-720="assets/films/chat-9x16-720.mp4" data-poster="assets/films/chat-16x9.webp" data-tall-poster="assets/films/chat-9x16.webp">
+          <track kind="captions" srclang="en" label="English" src="data:text/vtt;base64,V0VCVlRUCgoxCjAwOjAwOjAwLjAwMCAtLT4gMDA6MDA6MDQuMjAwClRoZSBpbnZvaWNlIGFycml2ZXMuIEl0IGlzIGV2aWRlbmNlIGZvciDigrkyMyw2MDAuCgoyCjAwOjAwOjA0LjIwMCAtLT4gMDA6MDA6MTAuMjAwCkEgdm9pY2Ugbm90ZSBpcyBub3QgYSBiaWxsLiDigrk0LDgwMCB3YWl0cyBmb3IgdGhlIENBLgoKMwowMDowMDoxMC4yMDAgLS0+IDAwOjAwOjE1LjQwMApTaXggZGF5cyBsYXRlciwgdGhlIGJpbGwgYXJyaXZlcyBhcyBhIHBob3RvLiBOb3cgdGhlIHBheW1lbnQgaXMgcHJvdmVkLgoKNAowMDowMDoxNS40MDAgLS0+IDAwOjAwOjE5LjAwMApUaGUgYmFuayBzdGF0ZW1lbnQ6IDQgbGluZXMsIGFsbCByZWFkLgoKNQowMDowMDoxOS4wMDAgLS0+IDAwOjAwOjIyLjQwMApUaGUgc2FsZXMgc2hlZXQgaXMgY2hlY2tlZCBhZ2FpbnN0IHRoZSBpbnZvaWNlcy4KCjYKMDA6MDA6MjIuNDAwIC0tPiAwMDowMDoyNC44MDAKVGhlIGNsaWVudCBuZWVkcyB0aGUgYm9va3MgZm9yIGEgYmFuayBsb2FuLgoKNwowMDowMDoyNC44MDAgLS0+IDAwOjAwOjMwLjAwMApUaGUgZmlybSBjYW4gYW5zd2VyIGF0IG9uY2U6IGV2ZXJ5IGxpbmUgaXMgcHJvdmVkLgo=">
+          <track kind="captions" srclang="hi-Latn" label="Hinglish" src="data:text/vtt;base64,V0VCVlRUCgoxCjAwOjAwOjAwLjAwMCAtLT4gMDA6MDA6MDQuMjAwCkludm9pY2UgYWEgZ2F5YS4g4oK5MjMsNjAwIGthIHNhYm9vdCBtaWwgZ2F5YS4KCjIKMDA6MDA6MDQuMjAwIC0tPiAwMDowMDoxMC4yMDAKVm9pY2Ugbm90ZSBiaWxsIG5haGkgaG90YS4g4oK5NCw4MDAgQ0Ega2UgbGl5ZSBydWthIGhhaS4KCjMKMDA6MDA6MTAuMjAwIC0tPiAwMDowMDoxNS40MDAKQ2hoZSBkaW4gYmFhZCBiaWxsIGtpIHBob3RvIGFheWkuIEFiIHBheW1lbnQga2Egc2Fib290IGhhaS4KCjQKMDA6MDA6MTUuNDAwIC0tPiAwMDowMDoxOS4wMDAKQmFuayBzdGF0ZW1lbnQ6IDQgbGluZXMsIHNhYiBwYWRoaSBnYXlpLgoKNQowMDowMDoxOS4wMDAgLS0+IDAwOjAwOjIyLjQwMApTYWxlcyBzaGVldCBpbnZvaWNlcyBzZSBtaWxheWkgZ2F5aS4KCjYKMDA6MDA6MjIuNDAwIC0tPiAwMDowMDoyNC44MDAKQ2xpZW50IGtvIGJhbmsgbG9hbiBrZSBsaXllIGJvb2tzIGNoYWhpeWUuCgo3CjAwOjAwOjI0LjgwMCAtLT4gMDA6MDA6MzAuMDAwCkZpcm0gdHVyYW50IGphd2FiIGRldGkgaGFpOiBoYXIgbGluZSBrYSBzYWJvb3QgaGFpLgo=">
+        </video>
+        <button class="film-go" type="button"><svg viewBox="0 0 18 20" aria-hidden="true"><path d="M1 1l16 9-16 9z"/></svg>Watch the film</button>
+      </div>
+      <p class="film-cap">30 seconds, with music. The captions explain each step.</p>
+      <div class="film-bar">
+        <button class="film-play" type="button">Play</button>
+        <input class="film-seek" type="range" min="0" max="1000" value="0" aria-label="Position in the film">
+        <button class="film-snd" type="button" aria-pressed="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="sp" d="M2.5 7.4h3.2L10 3.8v12.4l-4.3-3.6H2.5z"/><path class="w" d="M13 7.2a4 4 0 0 1 0 5.6M15.4 4.9a7.2 7.2 0 0 1 0 10.2"/><path class="x" d="M13.2 7.6l4.6 4.8M17.8 7.6l-4.6 4.8"/></svg><span class="snd-t">Sound</span></button>
+        <div class="film-langs" role="group" aria-label="Caption language"><button class="film-lang" type="button" data-lang="en" aria-pressed="true">English</button><button class="film-lang" type="button" data-lang="hi" aria-pressed="false" lang="hi-Latn">Hinglish</button></div>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<!-- WORKFLOW -->
+<!-- SCENE: the book opens (js/scene-book.js) -->
+<section class="mx" data-pg="how-it-works" id="mx-book" aria-label="Mira Studio's April, closed as a book">
+<template shadowrootmode="open"><link rel="stylesheet" href="css/scenes.css"><link rel="stylesheet" href="css/scene-book.css">
+<div class="stage">
+  <p class="sr">Mira Studio's April as a book: the bank statement on the left, the books on the right. Each line is written and proved with a tick; the one without a bill is held, not guessed, until the bill arrives on chat a week later. The closing balance, 79,400.00, matches the bank. Then the whole year, the same way.</p>
+  <div aria-hidden="true">
+    <div class="shaker">
+      <div class="lamp"></div>
+      <div class="monthbig" id="monthbig"></div>
+      <div class="scene3d">
+        <div class="book" id="book">
+          <div class="half l"><div class="board"></div></div>
+          <div class="half r"><div class="board"></div><div class="edges"></div><div class="page rp" id="basePage"></div><svg class="ribbon" id="ribbon" viewBox="0 0 20 120"><path d="M3 0 H17 V114 L10 104 L3 114 Z" fill="#C99A45"/><path d="M3 0 H17 V7 H3 Z" fill="rgba(0,0,0,.28)"/></svg></div>
+          <div class="leaves" id="leaves"></div>
+          <div class="cover" id="cover">
+            <div class="cv-f"><div class="foil"><h3 id="foilH">Books<br>by Vakya</h3><p>Mira Studio, April 2026</p></div></div>
+            <div class="cv-b"><div class="page lp"><div class="pg-in">
+              <div class="pg-h"><b>Bank Statement</b><span>Current a/c ending 4471</span></div>
+              <div class="st-row hd"><span>Date</span><span>Narration</span><span class="a">Amount</span><span class="b">Balance</span></div>
+              <div class="st-row"><span>01 Apr</span><span>Opening</span><span class="a"></span><span class="b num">1,12,400.00</span></div>
+              <div class="st-row"><span>03 Apr</span><span class="n">ACH/GSTPMT/MAR26</span><span class="a num">-1,800.00</span><span class="b num">1,10,600.00</span></div>
+              <div class="st-row"><span>15 Apr</span><span class="n">NEFT/ARUNA/MS042</span><span class="a num">+23,600.00</span><span class="b num">1,34,200.00</span></div>
+              <div class="st-row"><span>18 Apr</span><span class="n">IMPS/RAJ ELECTRO</span><span class="a num">-4,800.00</span><span class="b num">1,29,400.00</span></div>
+              <div class="st-row"><span>26 Apr</span><span class="n">TRF/OWN A/C 7702</span><span class="a num">-50,000.00</span><span class="b num">79,400.00</span></div>
+            </div></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="chat" id="chat">Raj Electro, 25 Apr<div class="bill"><span class="deva">राज इलेक्ट्रो</span><br><span class="deva">प्रिंटर मरम्मत</span><br><b class="num">₹4,800</b></div></div>
+      <div class="wnib" id="wnib"><svg class="nibsvg" viewBox="0 0 28 46"><defs><linearGradient id="nibg" x1="0" x2="1"><stop offset="0" stop-color="#8E6420"/><stop offset=".45" stop-color="#F3DC9A"/><stop offset="1" stop-color="#9C7228"/></linearGradient></defs><path d="M14 46 L4 22 Q4 6 14 1 Q24 6 24 22 Z" fill="url(#nibg)" stroke="#6E4B14" stroke-width="1"/><path d="M14 46 L14 19" stroke="#5A3D10" stroke-width="1.2"/><circle cx="14" cy="17" r="2.4" fill="#5A3D10"/></svg></div>
+    </div>
+    <canvas class="fx" id="fx"></canvas>
+    <p class="caption" id="cap"></p>
+  </div>
+</div>
+</template>
+</section>
+
+<section class="section section-rule" data-pg="how-it-works" id="workflow" aria-labelledby="wf-title">
+  <div class="wrap">
+    <div class="wf-head">
+      <div>
+        <h2 class="display" id="wf-title">Close One Client's April Books.</h2>
+        <p class="copy">Mira Studio is a sample client. Follow one sale into the journal, then decide what to do with a payment the documents don't explain.</p>
+      </div>
+    </div>
+
+    <div class="steps" role="tablist" aria-label="Walkthrough steps">
+      <span class="steps-track" aria-hidden="true"><i class="st-fill"></i><b class="st-pulse"></b></span>
+      <button role="tab" id="t1" aria-controls="p1" aria-selected="true" type="button"><span>1</span>The documents</button>
+      <button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1" type="button"><span>2</span>Match and post</button>
+      <button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1" type="button"><span>3</span>CA review</button>
+      <button role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1" type="button"><span>4</span>The books</button>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1">
+      <div class="panel-text">
+        <h3>The Client's April File Arrives.</h3>
+        <p class="copy">A sales invoice, the bank statement, and a repair bill that turns up a week later on chat. Books by Vakya reads PDFs, spreadsheets and scans, including documents in Indian languages.</p>
+        <div class="actions"><button class="btn btn-paper" type="button" data-go="2">Next: match and post</button></div>
+      </div>
+      <div class="board">
+        <div class="fan">
+          <div class="sheet d1"><p class="k">Bank statement</p><h4>April 2026</h4><p>Account ending 4471<br>4 transactions, 1 to 30 April</p></div>
+          <div class="sheet d2"><p class="k">Sales invoice</p><h4>MS-042</h4><p>To Aruna Textiles<br>Taxable ₹20,000, GST 18%</p><p class="big">₹23,600</p></div>
+          <div class="sheet d3"><p class="k">Repair bill</p><h4>Raj Electro</h4><p>Printer repair, 18 April</p><p class="big">₹4,800</p><span class="via">Sent on chat, 25 Apr</span></div>
+          <div class="reader" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#mark"/></svg><div><b>Read into the client file</b>3 documents, ready to match</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+      <div class="panel-text">
+        <h3>The Sale Posts, with Its Proof Attached.</h3>
+        <p class="copy">The ₹23,600 credit shares a customer, a reference and an amount with invoice MS-042. Written rules decide the accounts and split the GST. Every line keeps a link to the document and the rule behind it.</p>
+        <div class="actions"><button class="btn btn-paper" type="button" data-go="3">Next: CA review</button></div>
+      </div>
+      <div class="board">
+        <div class="post">
+        <div class="ledger">
+          <h4>Journal, Mira Studio, April 2026</h4>
+          <table class="jtable">
+            <thead><tr><th>Date</th><th>Account</th><th class="num">Debit</th><th class="num">Credit</th></tr></thead>
+            <tbody>
+              <tr class="grp"><td>10 Apr</td><td>Aruna Textiles</td><td class="num">23,600.00</td><td></td></tr>
+              <tr><td></td><td class="ind">Sales</td><td></td><td class="num">20,000.00</td></tr>
+              <tr><td></td><td class="ind">Output CGST</td><td></td><td class="num">1,800.00</td></tr>
+              <tr><td></td><td class="ind">Output SGST</td><td></td><td class="num">1,800.00</td></tr>
+              <tr class="grp"><td>15 Apr</td><td>Bank</td><td class="num">23,600.00</td><td></td></tr>
+              <tr><td></td><td class="ind">Aruna Textiles</td><td></td><td class="num">23,600.00</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="evid" role="list" aria-label="The proof kept with these entries">
+          <div class="ev" role="listitem" data-rows="0"><p class="k">Document</p><b>Invoice MS-042</b>Page 1, to Aruna Textiles</div>
+          <div class="ev" role="listitem" data-rows="2,3"><p class="k">Rule</p><b>Intra-state sale</b>GST 18% as CGST + SGST</div>
+          <div class="ev" role="listitem" data-rows="4"><p class="k">Bank line</p><b>Statement, 15 Apr</b>NEFT / ARUNA / MS042</div>
+        </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+      <div class="panel-text">
+        <h3>A Payment Nobody Has Explained.</h3>
+        <p class="copy">₹4,800 went to Raj Electro and there is no bill. Books by Vakya won't guess whether it was repairs, a purchase or a loan. It holds the line, says why, and waits for a person.</p>
+        <div class="actions"><button class="btn btn-paper" type="button" data-go="4">Next: the books</button></div>
+      </div>
+      <div class="board">
+        <div class="review">
+          <div class="line" id="rv-line">
+            <span class="date">18 Apr</span>
+            <b>IMPS / RAJ ELECTRO</b>
+            <span class="amt">−4,800.00</span>
+            <span class="stamp" id="rv-stamp">Held for CA<small>No document</small></span>
+          </div>
+          <p class="reason" id="rv-reason"><b>Not posted.</b> No document explains this payment, so it stays out of the books.</p>
+          <div id="rv-bill" hidden>
+            <div class="bill"><p class="k">Bill from the client, 25 Apr</p><h4>Raj Electro</h4><p>Printer repair at the studio, 18 April. Paid by IMPS. ₹4,800.</p></div>
+          </div>
+          <div class="rv-actions">
+            <button class="btn btn-ink-line" type="button" id="rv-attach" style="border-color:var(--line-d2);color:var(--chalk)">Attach the client's bill</button>
+            <button class="btn btn-paper" type="button" id="rv-approve" disabled>Approve as repairs and maintenance</button>
+          </div>
+          <p class="posted" id="rv-posted" hidden>Posted 18 Apr: Repairs and maintenance Dr 4,800, Bank Cr 4,800. Approved by the CA, with the bill attached.</p>
+        </div>
+      </div>
+      <figure class="film" data-film="bill" aria-label="Film: a handwritten Hindi bill, read field by field and posted with the CA's approval">
+      <h3>The Same Bill, Handwritten in Hindi.</h3>
+      <div class="film-box">
+        <video muted playsinline preload="none" aria-label="Film: a handwritten Hindi bill, read field by field and posted with the CA's approval" data-src-1080="assets/films/bill-16x9.mp4" data-src-720="assets/films/bill-16x9-720.mp4" data-tall-720="assets/films/bill-9x16-720.mp4" data-poster="assets/films/bill-16x9.webp" data-tall-poster="assets/films/bill-9x16.webp">
+          <track kind="captions" srclang="en" label="English" src="data:text/vtt;base64,V0VCVlRUCgoxCjAwOjAwOjAwLjAwMCAtLT4gMDA6MDA6MDEuNTAwCkEgaGFuZHdyaXR0ZW4gYmlsbCBpbiBIaW5kaSwgc2VudCBhcyBhIHBob3RvLgoKMgowMDowMDowMS41MDAgLS0+IDAwOjAwOjA2LjUwMApFYWNoIGZpZWxkIGlzIHJlYWQsIG9uZSBhdCBhIHRpbWUuCgozCjAwOjAwOjA2LjUwMCAtLT4gMDA6MDA6MDcuODAwCuKCuTQsMjAwIGFuZCDigrk2MDAgYWRkIHVwIHRvIOKCuTQsODAwLgoKNAowMDowMDowNy44MDAgLS0+IDAwOjAwOjEwLjYwMApUaGVyZSBpcyBubyBHU1RJTiwgc28gbm8gaW5wdXQgdGF4IGNyZWRpdCBpcyBjbGFpbWVkLgoKNQowMDowMDoxMC42MDAgLS0+IDAwOjAwOjEzLjgwMApUaGUgYmlsbCBtYXRjaGVzIHRoZSBwYXltZW50IHRoYXQgd2FzIGhlbGQgb24gMTggQXByaWwuCgo2CjAwOjAwOjEzLjgwMCAtLT4gMDA6MDA6MTguMDAwClRoZSBDQSBhcHByb3ZlcyBpdCwgYW5kIHRoZSBlbnRyeSBpcyBwb3N0ZWQuCg==">
+          <track kind="captions" srclang="hi-Latn" label="Hinglish" src="data:text/vtt;base64,V0VCVlRUCgoxCjAwOjAwOjAwLjAwMCAtLT4gMDA6MDA6MDEuNTAwCkhpbmRpIG1laW4gaGFhdGggc2UgbGlraGEgYmlsbCwgcGhvdG8gbWVpbiBhYXlhLgoKMgowMDowMDowMS41MDAgLS0+IDAwOjAwOjA2LjUwMApIYXIgY2hlZXogZWsgZWsga2Fya2UgcGFkaGkgamFhdGkgaGFpLgoKMwowMDowMDowNi41MDAgLS0+IDAwOjAwOjA3LjgwMArigrk0LDIwMCBhdXIg4oK5NjAwLCBrdWwg4oK5NCw4MDAuCgo0CjAwOjAwOjA3LjgwMCAtLT4gMDA6MDA6MTAuNjAwCkdTVElOIG5haGkgaGFpLCBpc2xpeWUgaW5wdXQgdGF4IGNyZWRpdCBuYWhpIGxpeWEgamFhdGEuCgo1CjAwOjAwOjEwLjYwMCAtLT4gMDA6MDA6MTMuODAwCjE4IEFwcmlsIGtpIGpvIHBheW1lbnQgcnVraSB0aGksIGJpbGwgdXNzZSBtYXRjaCBobyBnYXlhLgoKNgowMDowMDoxMy44MDAgLS0+IDAwOjAwOjE4LjAwMApDQSBhcHByb3ZlIGthcnRlIGhhaW4sIGF1ciBlbnRyeSBwb3N0IGhvIGphYXRpIGhhaS4K">
+        </video>
+        <button class="film-go" type="button"><svg viewBox="0 0 18 20" aria-hidden="true"><path d="M1 1l16 9-16 9z"/></svg>Watch the film</button>
+      </div>
+      <p class="film-cap">18 seconds, no sound. The captions explain each step.</p>
+      <div class="film-bar">
+        <button class="film-play" type="button">Play</button>
+        <input class="film-seek" type="range" min="0" max="1000" value="0" aria-label="Position in the film">
+        <div class="film-langs" role="group" aria-label="Caption language"><button class="film-lang" type="button" data-lang="en" aria-pressed="true">English</button><button class="film-lang" type="button" data-lang="hi" aria-pressed="false" lang="hi-Latn">Hinglish</button></div>
+      </div>
+    </figure>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p4" aria-labelledby="t4" hidden>
+      <div class="panel-text">
+        <h3>Only Proved and Approved Entries Reach the Statements.</h3>
+        <p class="copy">Pick any number and follow it back to its journal entry, its document and the rule that posted it.</p>
+        <div class="actions"><button class="btn btn-paper" type="button" id="trace-btn">Trace revenue</button></div>
+        <ol class="trail" id="trail" aria-live="polite">
+          <li><i>1</i><span>Revenue from operations, ₹20,000<small>Statement of profit and loss, April</small></span></li>
+          <li><i>2</i><span>Journal, 10 April: Sales Cr 20,000<small>Posted from the sales invoice</small></span></li>
+          <li><i>3</i><span>Tax invoice MS-042, page 1<small>Taxable value ₹20,000 to Aruna Textiles</small></span></li>
+          <li><i>4</i><span>Rule applied<small>Intra-state sale, GST 18% split as CGST and SGST</small></span></li>
+        </ol>
+      </div>
+      <div class="board">
+        <div class="ledger pl">
+          <h4>Statement of profit and loss, April 2026</h4>
+          <table>
+            <tbody>
+              <tr id="pl-rev"><td>Revenue from operations</td><td class="num">20,000.00</td></tr>
+              <tr id="pl-rep"><td>Repairs and maintenance</td><td class="num" id="pl-rep-v">0.00</td></tr>
+              <tr class="total"><td>Profit before tax</td><td class="num" id="pl-pbt">20,000.00</td></tr>
+            </tbody>
+          </table>
+          <p class="held-note" id="pl-note">One line of ₹4,800 is still held for the CA, so it is not in these figures. Approve it in step 3 and watch this change.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROOF -->
+<!-- SCENE: the thread (js/scene-thread.js) -->
+<section class="mx" data-pg="proof-and-security" id="mx-thread" aria-label="Every number has a thread to its proof">
+<template shadowrootmode="open"><link rel="stylesheet" href="css/scenes.css">
+<div class="stage">
+  <p class="sr">Pick any number in the books and pull its thread. Sales of 20,000.00 leads to its journal entry, the entry to tax invoice MS-042, and the invoice to the 23,600.00 that reached the bank, with MS042 in the narration. Every number has a thread to its proof.</p>
+  <div aria-hidden="true">
+    <canvas id="th"></canvas>
+    <div class="fog"></div>
+    <div class="w3">
+      <div class="n3 st" id="n_st"><h4>From Mira Studio's April books</h4>
+        <div class="ln big" data-k="sales"><span>Sales</span><span class="num" data-a="sales"><span class="hl">20,000.00</span></span></div>
+        <div class="ln" data-k="gstc"><span>GST collected</span><span class="num" data-a="gstc">3,600.00</span></div>
+        <div class="ln" data-k="rep"><span>Printer repair</span><span class="num" data-a="rep">4,800.00</span></div>
+        <div class="ln" data-k="gstp"><span>GST paid for March</span><span class="num" data-a="gstp">1,800.00</span></div>
+        <div class="ln" data-k="dep"><span>Moved to own deposit</span><span class="num" data-a="dep">50,000.00</span></div>
+        <div class="ln" data-k="bank"><span>Bank balance, 30 Apr</span><b class="num" data-a="bank">79,400.00</b></div>
+      </div>
+      <div class="n3 jr" id="n_jr"><h4>Journal entry, 15 Apr</h4>
+        <div class="ln" data-a="total"><span>Aruna Textiles Dr</span><b class="num">23,600.00</b></div>
+        <div class="ln" data-a="sales"><span>&nbsp;&nbsp;To Sales</span><span class="num hl">20,000.00</span></div>
+        <div class="ln"><span>&nbsp;&nbsp;To CGST</span><span class="num">1,800.00</span></div>
+        <div class="ln"><span>&nbsp;&nbsp;To SGST</span><span class="num">1,800.00</span></div>
+      </div>
+      <div class="n3 iv" id="n_iv"><h4 data-a="num">Tax invoice MS-042</h4>
+        <div class="ln"><span>Billed to</span><b>Aruna Textiles</b></div>
+        <div class="ln"><span>Taxable value</span><span class="num">20,000.00</span></div>
+        <div class="ln" data-a="gst"><span>CGST 9% + SGST 9%</span><span class="num">3,600.00</span></div>
+        <div class="ln" data-a="total" style="border-top:1px solid var(--rule);margin-top:6px;padding-top:6px"><b>Total</b><b class="num hl">23,600.00</b></div>
+      </div>
+      <div class="n3 bk" id="n_bk"><h4>Bank statement, a/c ending 4471</h4>
+        <div class="ln" data-a="l03"><span>03 Apr</span><span>ACH/GSTPMT/MAR26</span><span class="num">-1,800.00</span></div>
+        <div class="ln" data-a="l15"><span>15 Apr</span><span class="hl">NEFT/ARUNA/MS042</span><b class="num">+23,600.00</b></div>
+        <div class="ln" data-a="l18"><span>18 Apr</span><span>IMPS/RAJ ELECTRO</span><span class="num">-4,800.00</span></div>
+        <div class="ln" data-a="l26"><span>26 Apr</span><span>TRF/OWN A/C 7702</span><span class="num">-50,000.00</span></div>
+      </div>
+      <div class="n3 sm" id="n_ch"><h4>GST challan, March</h4><div class="ln"><span>Paid</span><b class="num">1,800.00</b></div></div>
+      <div class="n3 sm hindi" id="n_rb"><h4>Bill, handwritten</h4><div class="ln deva"><span>राज इलेक्ट्रो, प्रिंटर मरम्मत</span></div><div class="ln"><span></span><b class="num">₹4,800</b></div></div>
+      <div class="n3 sm chatn" id="n_ct"><h4>Client chat, 25 Apr</h4><div class="ln"><span>Sending the printer bill now</span></div></div>
+      <div class="n3 sm" id="n_da"><h4>Deposit advice</h4><div class="ln"><span>Own a/c 7702</span><b class="num">50,000.00</b></div></div>
+      <div class="knot3" id="k0"></div>
+      <div class="knot3" id="k1"></div>
+      <div class="knot3" id="k2"></div>
+    </div>
+    <p class="caption" id="cap"></p>
+  </div>
+</div>
+</template>
+</section>
+
+<section class="section section-rule" data-pg="proof-and-security" id="proof" aria-labelledby="proof-title">
+  <div class="wrap">
+    <h2 class="display" id="proof-title">Who Gets to Write a Ledger Entry?</h2>
+    <p class="copy" style="margin-top:1.2rem">A model can help read a scan. It never decides what goes in the books.</p>
+    <div class="taccount">
+      <div class="tside ai">
+        <h3>A Model May Help</h3>
+        <ul>
+          <li><svg aria-hidden="true"><use href="#eye"/></svg><span>Read a scanned or photographed invoice</span></li>
+          <li><svg aria-hidden="true"><use href="#eye"/></svg><span>Make sense of a narration like IMPS / RAJ ELECTRO</span></li>
+          <li><svg aria-hidden="true"><use href="#eye"/></svg><span>Read documents written in Indian languages</span></li>
+        </ul>
+      </div>
+      <div class="tside rules">
+        <h3>Only Written Rules Decide</h3>
+        <ul>
+          <li><svg aria-hidden="true"><use href="#check"/></svg><span>Which account an entry goes to</span></li>
+          <li><svg aria-hidden="true"><use href="#check"/></svg><span>How the tax is split and when it applies</span></li>
+          <li><svg aria-hidden="true"><use href="#check"/></svg><span>Whether the entry posts at all</span></li>
+        </ul>
+      </div>
+      <div class="tfoot"><p>When the evidence falls short, the line comes to you <b>with the reason.</b></p></div>
+    </div>
+
+    <div class="gates-head rv">
+      <h3>Three Questions Every Line Must Pass.</h3>
+      <p class="copy">A line posts only when all three answers are yes. One no brings it to you, with the reason.</p>
+    </div>
+    <div class="flow-wrap">
+      <svg class="flow flow-h" viewBox="0 0 1000 320" role="img" aria-label="Every line passes three questions in order: is there a document for it, do the amount, party and date agree, and does a written rule cover the account and GST. Three yeses make a proved entry. Any no holds the line for the CA with the reason.">
+      <path id="g-main" class="wire" d="M174 92 H846"/>
+      <path id="g-n1" class="wire" d="M300 134 V232"/>
+      <path id="g-n2" class="wire" d="M505 134 V232"/>
+      <path id="g-n3" class="wire" d="M710 134 V232"/>
+      <circle r="5" class="pulse p-ok"><animateMotion dur="3.2s" begin="0s" repeatCount="indefinite"><mpath href="#g-main"/></animateMotion></circle>
+      <circle r="4.5" class="pulse p-held"><animateMotion dur="2.4s" begin="-0.4s" repeatCount="indefinite"><mpath href="#g-n1"/></animateMotion></circle>
+      <rect class="card" x="24" y="62" width="150" height="60" rx="10"/><text class="lbl" x="99" y="88" text-anchor="middle">Every line</text><text class="sub" x="99" y="107" text-anchor="middle">on the statement</text>
+      <rect x="216" y="50" width="168" height="84" rx="12" class="gate" stroke="rgba(245,240,225,.22)" stroke-width="1.4"><animate attributeName="stroke" dur="3.2s" begin="0s" repeatCount="indefinite" values="rgba(245,239,227,.22);rgba(245,239,227,.22);#7FB896;rgba(245,239,227,.22);rgba(245,239,227,.22)" keyTimes="0;0.117;0.188;0.287;1"/></rect>
+      <text class="tiny" x="230" y="72">1</text><text class="lbl-d" x="300" y="97" text-anchor="middle">A document for it?</text><text class="sub-d" x="300" y="117" text-anchor="middle">a bill or invoice on file</text>
+      <text class="tiny" x="308" y="188">no</text>
+      <rect x="421" y="50" width="168" height="84" rx="12" class="gate" stroke="rgba(245,240,225,.22)" stroke-width="1.4"><animate attributeName="stroke" dur="3.2s" begin="0s" repeatCount="indefinite" values="rgba(245,239,227,.22);rgba(245,239,227,.22);#7FB896;rgba(245,239,227,.22);rgba(245,239,227,.22)" keyTimes="0;0.423;0.493;0.593;1"/></rect>
+      <text class="tiny" x="435" y="72">2</text><text class="lbl-d" x="505" y="97" text-anchor="middle">Do they agree?</text><text class="sub-d" x="505" y="117" text-anchor="middle">amount, party and date</text>
+      <text class="tiny" x="513" y="188">no</text>
+      <rect x="626" y="50" width="168" height="84" rx="12" class="gate" stroke="rgba(245,240,225,.22)" stroke-width="1.4"><animate attributeName="stroke" dur="3.2s" begin="0s" repeatCount="indefinite" values="rgba(245,239,227,.22);rgba(245,239,227,.22);#7FB896;rgba(245,239,227,.22);rgba(245,239,227,.22)" keyTimes="0;0.728;0.798;0.898;1"/></rect>
+      <text class="tiny" x="640" y="72">3</text><text class="lbl-d" x="710" y="97" text-anchor="middle">A rule for it?</text><text class="sub-d" x="710" y="117" text-anchor="middle">the account and GST split</text>
+      <text class="tiny" x="718" y="188">no</text>
+      <text class="tiny" x="402.5" y="83" text-anchor="middle">yes</text>
+      <text class="tiny" x="607.5" y="83" text-anchor="middle">yes</text>
+      <text class="tiny" x="820.0" y="83" text-anchor="middle">yes</text>
+      <rect class="ok-card" x="846" y="62" width="130" height="60" rx="10"/><text class="lbl-d" x="911" y="88" text-anchor="middle">Proved entry</text><text class="sub-d" x="911" y="107" text-anchor="middle">posted</text>
+      <rect class="held-card" x="216" y="232" width="578" height="70" rx="12"/><text class="lbl-d" x="236" y="261">Held for the CA, with the reason</text><text class="sub-d" x="236" y="284">Example: IMPS / RAJ ELECTRO, &#8377;4,800, stops at question 1 with &#8220;no bill&#8221;.</text>
+      </svg>
+      <svg class="flow flow-v" viewBox="0 0 360 600" role="img" aria-label="Every line passes three questions in order: is there a document for it, do the amount, party and date agree, and does a written rule cover the account and GST. Three yeses make a proved entry. Any no holds the line for the CA with the reason.">
+      <path id="gv-main" class="wire" d="M120 66 V530"/>
+      <path class="wire" d="M220 146 H236"/>
+      <path class="wire" d="M220 276 H236"/>
+      <path class="wire" d="M220 406 H236"/>
+      <circle r="5" class="pulse p-ok"><animateMotion dur="3.4s" begin="0s" repeatCount="indefinite"><mpath href="#gv-main"/></animateMotion></circle>
+      <rect class="card" x="20" y="10" width="200" height="56" rx="10"/><text class="lbl" x="120" y="35" text-anchor="middle">Every line</text><text class="sub" x="120" y="54" text-anchor="middle">on the statement</text>
+      <rect x="20" y="106" width="200" height="80" rx="12" class="gate" stroke="rgba(245,240,225,.22)" stroke-width="1.4"><animate attributeName="stroke" dur="3.4s" begin="0s" repeatCount="indefinite" values="rgba(245,239,227,.22);rgba(245,239,227,.22);#7FB896;rgba(245,239,227,.22);rgba(245,239,227,.22)" keyTimes="0;0.1;0.172;0.27;1"/></rect>
+      <text class="tiny" x="34" y="126">1</text><text class="lbl-d" x="120" y="150" text-anchor="middle">A document for it?</text><text class="sub-d" x="120" y="169" text-anchor="middle">a bill or invoice on file</text>
+      <text class="tiny" x="228" y="140" text-anchor="middle">no</text>
+      <rect class="held-card" x="236" y="120" width="116" height="52" rx="10"/><text class="tiny" x="294" y="141" text-anchor="middle">held for CA</text><text class="rsn" x="294" y="160" text-anchor="middle">no bill</text>
+      <rect x="20" y="236" width="200" height="80" rx="12" class="gate" stroke="rgba(245,240,225,.22)" stroke-width="1.4"><animate attributeName="stroke" dur="3.4s" begin="0s" repeatCount="indefinite" values="rgba(245,239,227,.22);rgba(245,239,227,.22);#7FB896;rgba(245,239,227,.22);rgba(245,239,227,.22)" keyTimes="0;0.38;0.453;0.55;1"/></rect>
+      <text class="tiny" x="34" y="256">2</text><text class="lbl-d" x="120" y="280" text-anchor="middle">Do they agree?</text><text class="sub-d" x="120" y="299" text-anchor="middle">amount, party and date</text>
+      <text class="tiny" x="228" y="270" text-anchor="middle">no</text>
+      <rect class="held-card" x="236" y="250" width="116" height="52" rx="10"/><text class="tiny" x="294" y="271" text-anchor="middle">held for CA</text><text class="rsn" x="294" y="290" text-anchor="middle">amounts differ</text>
+      <rect x="20" y="366" width="200" height="80" rx="12" class="gate" stroke="rgba(245,240,225,.22)" stroke-width="1.4"><animate attributeName="stroke" dur="3.4s" begin="0s" repeatCount="indefinite" values="rgba(245,239,227,.22);rgba(245,239,227,.22);#7FB896;rgba(245,239,227,.22);rgba(245,239,227,.22)" keyTimes="0;0.66;0.733;0.83;1"/></rect>
+      <text class="tiny" x="34" y="386">3</text><text class="lbl-d" x="120" y="410" text-anchor="middle">A rule for it?</text><text class="sub-d" x="120" y="429" text-anchor="middle">the account and GST split</text>
+      <text class="tiny" x="228" y="400" text-anchor="middle">no</text>
+      <rect class="held-card" x="236" y="380" width="116" height="52" rx="10"/><text class="tiny" x="294" y="401" text-anchor="middle">held for CA</text><text class="rsn" x="294" y="420" text-anchor="middle">no rule</text>
+      <text class="tiny" x="128" y="90">yes</text>
+      <text class="tiny" x="128" y="215">yes</text>
+      <text class="tiny" x="128" y="345">yes</text>
+      <text class="tiny" x="128" y="492">yes</text>
+      <rect class="ok-card" x="20" y="530" width="200" height="56" rx="10"/><text class="lbl-d" x="120" y="555" text-anchor="middle">Proved entry</text><text class="sub-d" x="120" y="574" text-anchor="middle">posted</text>
+      </svg>
+    </div>
+
+    <div class="counts">
+      <div class="count"><svg class="tick" viewBox="0 0 32 26" aria-hidden="true"><path d="M3 14.5c3 2.2 5.2 4.6 7.2 8.4C14 14 20.5 6.4 29 2.5"/></svg><b><span data-count="49">49</span> <small>of 49</small></b><p>real bank statements read and proved <span class="tm" data-tm="B" data-trace="B: agreed to bank statement, 49 of 49 real statements" role="img" aria-label="B: agreed to bank statement, 49 of 49 real statements" tabindex="0">B</span></p><div class="bar" style="--v:100" aria-hidden="true"><i></i></div><div class="bar-k">100%</div></div>
+      <div class="count"><svg class="tick" viewBox="0 0 32 26" aria-hidden="true"><path d="M3 14.5c3 2.2 5.2 4.6 7.2 8.4C14 14 20.5 6.4 29 2.5"/></svg><b><span data-count="1324">1,324</span> <small>of 1,344</small></b><p>real invoices read and proved <span class="tm" data-tm="✓" data-trace="✓: agreed to the document, 1,324 of 1,344 real invoices" role="img" aria-label="✓: agreed to the document, 1,324 of 1,344 real invoices" tabindex="0">✓</span></p><div class="bar" style="--v:98.5" aria-hidden="true"><i></i></div><div class="bar-k">98.5%</div></div>
+    </div>
+    <p class="src">Counts from the real CA-firm files tested so far.</p>
+  </div>
+</section>
+
+<!-- PRODUCT -->
+<section class="section section-rule" data-pg="how-it-works" id="product" aria-labelledby="product-title">
+  <div class="wrap">
+    <h2 class="display" id="product-title">What Your Team Opens Each Morning.</h2>
+    <p class="copy" style="margin-top:1.2rem">One list of what is holding up each client's close, and statements built straight from the journal.</p>
+    <div class="seg shots-tabs" role="group" aria-label="Choose a screen">
+      <button type="button" aria-pressed="true" data-shot="0">Daily worklist</button>
+      <button type="button" aria-pressed="false" data-shot="1">Financial statements</button>
+    </div>
+    <figure class="frame">
+      <div class="frame-bar" aria-hidden="true"><i></i><i></i><i></i><span id="shot-name">Daily worklist</span><em>Prototype screen, sample data</em></div>
+      <div class="crop"><div class="stage"><img id="shot" src="assets/product-worklist.webp" width="1917" height="862" alt="Daily worklist showing overdue filings, documents to review and clients needing attention." loading="lazy" decoding="async"><div class="spots" id="spots" aria-hidden="true"></div></div></div>
+      <figcaption><span id="shot-cap">The daily worklist: overdue filings, documents to review and unanswered client questions, across every client.</span><ol class="notes" id="notes"></ol></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- PICTURE 5: one file, six rooms -->
+<section class="pg" data-pg="proof-and-security" id="p-safe" aria-labelledby="h-safe">
+  <div class="wrap">
+    <div class="p-pl" id="trip">
+      <h2 class="display pg-h" id="h-safe">Follow One File.</h2>
+      <div class="pl-stage trip-stage" role="img" aria-label="One file goes through six rooms. It is sent without a password. It travels locked. It is kept in a locker of its own, in India. Its ID numbers are covered before an AI model reads it. Every look is written in a register that nobody can rub out. When the firm leaves, everything goes with it and our copy is shredded within 30 days.">
+        <div class="world trip"><div class="rooms"></div><div class="actor"><div><b>Mira, April</b><i data-t="1,12,400"></i><i data-t="&#8722;1,800"></i><i data-t="+23,600"></i></div></div></div>
+      </div>
+      <div class="pl-say"><h3 class="pl-t"></h3><p class="pl-s"></p></div>
+      <div class="pl-bar"><button type="button" class="pl-go" data-s="play"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="i-play" d="M6 3.5l10.5 6.5L6 16.5z"/><path class="i-pause" d="M5 3.5h3.5v13H5zM11.5 3.5H15v13h-3.5z"/></svg><span>Play</span></button><ol class="pl-rail"></ol></div>
+    </div>
+  </div>
+</section>
+
+<!-- SECURITY: seven promises, one switch, and the DPDP Act -->
+<section class="section section-rule" data-pg="proof-and-security" id="security" aria-labelledby="sec-title">
+  <div class="wrap">
+    <h2 class="display" id="sec-title">Your Clients' Data Stays Yours.</h2>
+    <p class="copy sd-lead">Your clients trust you with their bank statements, and the law asks you to keep them private. So here is what we do with every file, in plain words.</p>
+    <div class="sd">
+      <dl class="sd-list">
+        <div><dt>Kept in India.</dt><dd>Files are stored and worked on inside India.</dd></div>
+        <div><dt>Locked, Always.</dt><dd>Encrypted while they travel and while they are stored.</dd></div>
+        <div><dt>No Portal Passwords.</dt><dd>We never ask for a GST, income tax or bank password. There is no box to type one in.</dd></div>
+        <div><dt>ID Numbers Stay Out of AI.</dt><dd>Full PAN, GSTIN, Aadhaar and account numbers are never sent to an AI model. Your files never train public AI.</dd></div>
+        <div><dt>Your Firm, Your Walls.</dt><dd>No other firm can see your clients. Inside your firm, you choose who opens which client.</dd></div>
+        <div><dt>Every Look Is Logged.</dt><dd>Who opened, changed or downloaded a file, and when. No one can edit that log, not even us.</dd></div>
+        <div><dt>Leave with Everything.</dt><dd>Take all your data out when you go. We then delete our copy within 30 days, except what the law says to keep.</dd></div>
+      </dl>
+      <div class="sd-side">
+        <div class="seg" role="group" aria-label="Show the same invoice two ways">
+          <button type="button" aria-pressed="false" data-see="you">What you see</button>
+          <button type="button" aria-pressed="true" data-see="ai">What an AI model sees</button>
+        </div>
+        <div class="sd-paper rv" id="sd-paper" data-see="ai" aria-live="polite">
+          <h3>Tax invoice MS-042</h3>
+          <p>Mira Studio to Aruna Textiles, 10 April 2026. Sample.</p>
+          <div class="sd-ln"><span>Seller GSTIN</span><span class="sd-id"><span class="num">27AAAAA0000A1Z5</span><span class="sr-only" hidden>covered</span></span></div>
+          <div class="sd-ln"><span>PAN</span><span class="sd-id"><span class="num">AAAAA0000A</span><span class="sr-only" hidden>covered</span></span></div>
+          <div class="sd-ln"><span>Bank account</span><span class="sd-id"><span class="num">0000 0000 4471</span><span class="sr-only" hidden>covered</span></span></div>
+          <div class="sd-ln"><span>Taxable value</span><b class="num">20,000.00</b></div>
+          <div class="sd-ln"><span>CGST 9% + SGST 9%</span><b class="num">3,600.00</b></div>
+          <div class="sd-ln tot"><b>Total</b><b class="num">₹23,600.00</b></div>
+        </div>
+        <p class="sd-no rv"><s>GST portal password</s><b>We have no box for this. We never ask.</b></p>
+      </div>
+    </div>
+    <p class="sd-more"><a class="btn btn-line" href="#security-page">Read our security page</a></p>
+    <div class="dpdp" id="dpdp">
+      <h3>Built Around the DPDP Act.</h3>
+      <p class="copy sd-lead">Under the Digital Personal Data Protection Act, 2023, your firm stays responsible for your clients' personal data, even when another company works on it for you. So we make your part simple.</p>
+      <div class="ta lab" role="table" aria-label="What the DPDP Act asks, and what you get from us">
+      <div class="ta-row" role="row"><div class="ta-h" role="columnheader">What the Act Asks</div><div class="ta-h ta-r" role="columnheader">What You Get from Us</div></div>
+      <div class="ta-row" role="row"><div class="ta-c" role="cell" data-l="What the Act Asks">A written contract with anyone who processes data for you.</div><div class="ta-c ta-r wr" role="cell" data-l="What You Get from Us"><svg class="tk" viewBox="0 0 32 26" aria-hidden="true"><path pathLength="100" d="M3 14.5c3 2.2 5.2 4.6 7.2 8.4C14 14 20.5 6.4 29 2.5"/></svg><span>An agreement with your firm, signed before the first file comes in.</span></div></div>
+      <div class="ta-row" role="row"><div class="ta-c" role="cell" data-l="What the Act Asks">Reasonable safeguards: encryption, access control, logs and backups.</div><div class="ta-c ta-r wr" role="cell" data-l="What You Get from Us"><svg class="tk" viewBox="0 0 32 26" aria-hidden="true"><path pathLength="100" d="M3 14.5c3 2.2 5.2 4.6 7.2 8.4C14 14 20.5 6.4 29 2.5"/></svg><span>All four, written into that agreement.</span></div></div>
+      <div class="ta-row" role="row"><div class="ta-c" role="cell" data-l="What the Act Asks">Quick notice if personal data ever leaks.</div><div class="ta-c ta-r wr" role="cell" data-l="What You Get from Us"><svg class="tk" viewBox="0 0 32 26" aria-hidden="true"><path pathLength="100" d="M3 14.5c3 2.2 5.2 4.6 7.2 8.4C14 14 20.5 6.4 29 2.5"/></svg><span>We tell your firm without delay, with the facts you need for your own notice.</span></div></div>
+      <div class="ta-row" role="row"><div class="ta-c" role="cell" data-l="What the Act Asks">Data erased when it is no longer needed, unless a law says to keep it.</div><div class="ta-c ta-r wr" role="cell" data-l="What You Get from Us"><svg class="tk" viewBox="0 0 32 26" aria-hidden="true"><path pathLength="100" d="M3 14.5c3 2.2 5.2 4.6 7.2 8.4C14 14 20.5 6.4 29 2.5"/></svg><span>Erased when you ask. What the law says to keep is kept, and you get a record of both.</span></div></div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- PICTURE 4: the office block -->
+<section class="pg" data-pg="pricing" id="p-worth" aria-labelledby="h-worth">
+  <div class="wrap worth">
+    <div class="worth-copy">
+      <h2 class="display pg-h" id="h-worth">How Many People Does It Take Today?</h2>
+      <p class="pg-s">Move the slider to your number of clients. One lit window is one person who writes up books all year.</p>
+      <label class="w-lab" for="w-in"><span>Your clients</span><b id="w-c">40</b></label>
+      <input type="range" id="w-in" min="10" max="200" step="10" value="40">
+      <div class="w-ends" aria-hidden="true"><span>10</span><span>200</span></div>
+      <p class="w-out"><b><span id="w-h">8,000</span> hours</b> a year. That is <b><span id="w-p">4</span> <span id="w-w">people</span></b>, on this work alone.</p>
+      <p class="w-line">Books by Vakya does this part first. Your people begin at the review.</p>
+      <p class="w-how">We count about 200 hours a year for one client, and 2,000 working hours a year for one person.</p>
+    </div>
+    <div class="block"><svg viewBox="0 0 720 448" role="img" aria-label="An office block at night. Each lit window is one person who writes up books all year."></svg></div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="section section-rule" data-pg="pricing" id="pricing" aria-labelledby="pricing-title">
+  <div class="wrap">
+    <h2 class="display" id="pricing-title">One Price for Each Client's Books.</h2>
+    <div class="fee">
+      <div class="fee-l">
+        <p class="k">Every client book includes</p>
+        <ul>
+          <li><svg aria-hidden="true"><use href="#check"/></svg><span>Bank statements, sales and purchase invoices, and prior-year financials</span></li>
+          <li><svg aria-hidden="true"><use href="#check"/></svg><span>Matching, posting and reconciliation, with the evidence kept for every entry</span></li>
+          <li><svg aria-hidden="true"><use href="#check"/></svg><span>Trial balance, profit and loss and balance sheet from the journal</span></li>
+          <li><svg aria-hidden="true"><use href="#check"/></svg><span>Your clients never pay us. You stay their CA.</span></li>
+        </ul>
+      </div>
+      <div class="fee-r">
+        <p class="k">Price</p>
+        <p class="price price-ask">Pricing on request</p>
+        <p class="price-sub">One fee for each client's books, billed to your CA firm. Ask us for the current price.</p>
+        <div class="fee-cta">
+          <a class="btn btn-ink" href="mailto:hello@vakya.site">Contact Us</a>
+          <a class="btn btn-ink-line" href="#request-a-demo">Use Books by Vakya</a>
+        </div>
+      </div>
+    </div>
+    <div class="who rv" role="img" aria-label="Your client deals only with you and pays you as today. Your CA firm pays Books by Vakya one fee per client a year and gets proved books back. Books by Vakya never bills your client.">
+      <div class="node"><b>Your client</b><span>Deals only with you</span></div>
+      <div class="link"><span class="lk">Documents and fees, as today</span><i></i></div>
+      <div class="node"><b>Your CA firm</b><span>Reviews and signs the books</span></div>
+      <div class="link"><span class="lk">One fee per client a year</span><span class="lk back">Proved books, ready to review</span><i></i><i class="r"></i></div>
+      <div class="node v"><b>Books by Vakya</b><span>Never bills your client</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="section section-rule pg-first" data-pg="team" id="team" aria-labelledby="team-title">
+  <div class="wrap">
+    <h2 class="sr-only" id="team-title">The Team</h2>
+    <div class="team-top">
+      <p class="story">Built for People Who Stayed Till 11&nbsp;pm.</p>
+      <p class="story-sub">We did the books by hand first, for real Indian businesses. Then we wrote the code.</p>
+    </div>
+    <h3 class="people-h">Founders</h3>
+    <ul class="people">
+      <li class="person"><div class="ph"><img src="assets/team/vivek.webp" alt="Vivek Dhandapani" width="560" height="720" decoding="sync"></div><div class="hd"><h4>Vivek Dhandapani</h4><p class="role">Co-Founder and CEO</p></div><p class="bio">12+ years delivering ML and AI projects across BFSI. IIT Madras alumnus, doctoral researcher at IIM Shillong on AI transparency in Indian financial institutions, and Associate Professor of Practice in AI at NISM (SEBI). His industry work includes Bain &amp; Company.</p></li>
+      <li class="person"><div class="ph"><img src="assets/team/devanshi.webp" alt="Devanshi Jindal" width="560" height="720" decoding="sync"></div><div class="hd"><h4>Devanshi Jindal</h4><p class="role">Co-Founder and Head of Business Development</p></div><p class="bio">Experience across startups, financial advisory, and legal and compliance work. She maps how CA firms actually work, so the product fixes real problems from day one.</p></li>
+      <li class="person"><div class="ph"><img src="assets/team/gautam.webp" alt="Gautam Chainani" width="560" height="720" decoding="sync"></div><div class="hd"><h4>Gautam Chainani</h4><p class="role">Co-Founder and Chief of Staff</p></div><p class="bio">35+ years of corporate leadership in India and abroad, most recently as CHRO of JSW Group. He serves on the boards of several companies.</p></li>
+    </ul>
+    <section class="experts" aria-labelledby="experts-title">
+      <h3 id="experts-title">Experts and External Advisors</h3>
+      <ul>
+        <li class="person"><div class="ph"><img src="assets/team/arya.webp" alt="Arya Rai" width="560" height="720" decoding="sync"></div><div class="hd"><p class="role">Subject Matter Expert</p><h4>Arya Rai</h4></div></li>
+        <li class="person"><div class="ph"><img src="assets/team/atharv.webp" alt="Atharv Agrawal" width="560" height="720" decoding="sync"></div><div class="hd"><p class="role">Strategic Advisor</p><h4>Atharv Agrawal</h4></div></li>
+        <li class="person"><div class="ph"><img src="assets/team/devesh.webp" alt="Devesh Tripathi" width="560" height="720" decoding="sync"></div><div class="hd"><p class="role">Governance Specialist</p><h4>Devesh Tripathi</h4></div></li>
+        <li class="person"><div class="ph"><img src="assets/team/elanshi.webp" alt="Elanshi Agrawal" width="560" height="720" decoding="sync"></div><div class="hd"><p class="role">Startup Enabler</p><h4>Elanshi Agrawal</h4></div></li>
+        <li class="person"><div class="ph"><img src="assets/team/harsh.webp" alt="Harsh Gulati" width="560" height="720" decoding="sync"></div><div class="hd"><p class="role">External Expert</p><h4>Harsh Gulati</h4></div></li>
+      </ul>
+    </section>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section section-rule" data-pg="pricing" id="faq" aria-labelledby="faq-title">
+  <div class="wrap split">
+    <div><h2 class="display" id="faq-title">Before You Bring a File.</h2></div>
+    <div class="faq">
+      <details><summary>What can my team upload?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Bank statements, sales and purchase invoices, and last year's financials. PDFs, spreadsheets, scans and photos, including documents in Indian languages.</p></details>
+      <details><summary>Do we have to give up the software we use now?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>No. Books by Vakya works beside it, and you can take your entries out in standard formats.</p></details>
+      <details><summary>How do I check a number in the books?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Follow the figure to its journal entry, then to the source document, the page and the rule used for the posting. Try it in <a href="#workflow">step 4 of the walkthrough</a>.</p></details>
+      <details><summary>What if a payment has no bill?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>It is held for you, with the reason. Your team gets the bill from the client and confirms the account. Until then the line stays open, and the draft figures leave it out.</p></details>
+      <details><summary>What if it gets something wrong?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>You see every entry with its document and its rule before you sign, so a wrong one can be found and changed. The log keeps who changed it, and when.</p></details>
+      <details><summary>Who signs and files the return?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>You do. We prepare the books. We do not sign, and we do not file for you.</p></details>
+      <details><summary>Where are my clients' files kept?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>On servers in India, encrypted. <a href="#security-page">Our security page</a> has the details.</p></details>
+      <details><summary>Does my clients' data go to an AI company?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>An AI model may help read a scan or a narration. It never gets a full PAN, GSTIN, Aadhaar or account number, and your files never train public AI.</p></details>
+      <details><summary>Are you DPDP compliant?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>The main duties under the Act start in May 2027, and we are building for them now: a written agreement with your firm, encryption, access logs, and deletion when you ask. We will use the word "compliant" only after an outside lawyer has checked our work. <a href="#security-page">Read our security page</a>.</p></details>
+      <details><summary>Will you contact my clients?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>No. Your clients deal only with you. We never bill them or sell to them.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section section-rule" data-pg="home how-it-works proof-and-security pricing team" aria-labelledby="cta-title">
+  <div class="wrap cta">
+    <div>
+      <h2 class="display" id="cta-title">Bring One Client's File. We'll Show You What Proves and What Doesn't.</h2>
+      <div class="cta-side">
+      <a class="btn btn-paper" href="#request-a-demo">Request a demo</a>
+      <p>Or write to <a class="mail" href="mailto:hello@vakya.site">hello@vakya.site</a>. We are in Mumbai.</p>
+      </div>
+    </div>
+    <figure class="sign" id="sign">
+      <div class="sign-paper">
+        <div class="sign-head"><b>Mira Studio</b><span>Books for April 2026, sample client</span></div>
+        <dl>
+          <dt>Closing balance, tied to the bank</dt><dd>₹79,400.00</dd>
+          <dt>Receipts and payments</dt><dd class="ok">Proved: 4 of 4 lines</dd>
+          <dt>Raj Electro, ₹4,800.00</dt><dd class="ok">Cleared by the CA</dd>
+        </dl>
+        <div class="sign-line">
+          <svg viewBox="0 0 320 110" role="img" aria-label="A pen signature, drawn as a sample scribble">
+            <path pathLength="100" d="M16 78C30 40 46 14 58 16c13 3-6 50-14 68-4 9-9 8-5-2 7-19 27-40 37-38 8 2-6 20-4 28 2 7 12-2 19-12 6-9 11-15 16-13 5 3-7 19-4 25 4 7 16-9 22-18 4-6 9-9 12-6 4 5-9 20-4 25 6 5 17-13 25-26 10-18 20-40 27-39 8 2-9 36-16 58-3 9-1 12 4 6 9-11 18-28 27-28 7 1 0 14 4 18 6 5 18-8 30-11 14-3 30 2 50-6"/>
+            <path pathLength="100" class="u" d="M40 98c60-9 150-14 236-9"/>
+          </svg>
+          <span>For the firm</span>
+        </div>
+      </div>
+      <figcaption>Your signature, on books you can stand behind.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- REQUEST A DEMO: our own form. It asks what the old site's form asked and goes to the same Formspree address (checked by tests/site.test.mjs) -->
+<section class="section section-rule pg-first" data-pg="request-a-demo" id="request-a-demo" aria-labelledby="ask-title">
+  <div class="wrap ask">
+    <div class="ask-l">
+      <h2 class="display" id="ask-title">Request a Demo</h2>
+      <p class="lede">Bring one client's file. We'll show you what proves and what doesn't.</p>
+    </div>
+    <div class="ask-paper">
+      <div class="ask-head"><b>To Books by Vakya, Mumbai</b><span id="ask-date"></span></div>
+      <form class="ask-in" id="ask-form" action="https://formspree.io/f/mdawdvbg" method="POST">
+        <div class="ask-grid">
+          <div class="ask-f"><label for="ask-name">Name</label><input id="ask-name" name="name" type="text" autocomplete="name" maxlength="100" required aria-describedby="ask-e-name"><svg class="ask-t" viewBox="0 0 32 26" aria-hidden="true"><use href="#tickmark"/></svg><p class="ask-e" id="ask-e-name"></p></div>
+          <div class="ask-f"><label for="ask-firm">Firm name</label><input id="ask-firm" name="firm" type="text" autocomplete="organization" maxlength="160" required aria-describedby="ask-e-firm"><svg class="ask-t" viewBox="0 0 32 26" aria-hidden="true"><use href="#tickmark"/></svg><p class="ask-e" id="ask-e-firm"></p></div>
+          <div class="ask-f"><label for="ask-city">City</label><input id="ask-city" name="city" type="text" autocomplete="address-level2" maxlength="80" required aria-describedby="ask-e-city"><svg class="ask-t" viewBox="0 0 32 26" aria-hidden="true"><use href="#tickmark"/></svg><p class="ask-e" id="ask-e-city"></p></div>
+          <div class="ask-f"><label for="ask-email">Email</label><input id="ask-email" name="email" type="email" autocomplete="email" maxlength="160" required aria-describedby="ask-e-email"><svg class="ask-t" viewBox="0 0 32 26" aria-hidden="true"><use href="#tickmark"/></svg><p class="ask-e" id="ask-e-email"></p></div>
+          <fieldset class="ask-f ask-n" role="radiogroup" aria-required="true" aria-describedby="ask-e-clients">
+            <legend>Number of client companies (approximate)</legend>
+            <div class="ask-opts">
+              <label><input type="radio" name="clients" value="Under 25" required><i><svg viewBox="0 0 32 26" aria-hidden="true"><use href="#tickmark"/></svg></i>Under 25</label>
+              <label><input type="radio" name="clients" value="25 to 50" required><i><svg viewBox="0 0 32 26" aria-hidden="true"><use href="#tickmark"/></svg></i>25 to 50</label>
+              <label><input type="radio" name="clients" value="50 to 100" required><i><svg viewBox="0 0 32 26" aria-hidden="true"><use href="#tickmark"/></svg></i>50 to 100</label>
+              <label><input type="radio" name="clients" value="100 to 200" required><i><svg viewBox="0 0 32 26" aria-hidden="true"><use href="#tickmark"/></svg></i>100 to 200</label>
+              <label><input type="radio" name="clients" value="200+" required><i><svg viewBox="0 0 32 26" aria-hidden="true"><use href="#tickmark"/></svg></i>200+</label>
+            </div>
+            <p class="ask-e" id="ask-e-clients"></p>
+          </fieldset>
+          <div class="ask-f"><label for="ask-phone">Phone (optional)</label><input id="ask-phone" name="phone" type="tel" autocomplete="tel" maxlength="40" aria-describedby="ask-e-phone"><svg class="ask-t" viewBox="0 0 32 26" aria-hidden="true"><use href="#tickmark"/></svg><p class="ask-e" id="ask-e-phone"></p></div>
+          <div class="ask-f"><label for="ask-message">What would you like to see? (optional)</label><textarea id="ask-message" name="message" rows="1" maxlength="2000" data-lenis-prevent></textarea></div>
+        </div>
+        <div class="ask-trap" aria-hidden="true"><label>Leave this empty <input name="_gotcha" type="text" tabindex="-1" autocomplete="off"></label></div>
+        <input type="hidden" name="subject" value="Demo request from the website">
+        <p class="ask-fail" role="alert" hidden>It did not go through. Please try once more, or write to <a href="mailto:hello@vakya.site">hello@vakya.site</a>.</p>
+        <div class="ask-foot"><button class="btn btn-ink" type="submit"><span aria-live="polite">Send my request</span></button><p>We write back within 24 hours.</p></div>
+        <p class="ask-small">We use these details only to write back to you. An outside form service carries them to us, so please do not put client papers or PAN numbers here.</p>
+      </form>
+      <div class="ask-done" tabindex="-1" aria-labelledby="ask-thanks" role="group" hidden>
+        <p class="ask-stamp" aria-hidden="true">Received<small></small></p>
+        <h3 id="ask-thanks"></h3>
+        <p>We will be in touch within 24 hours, at <b class="ask-to"></b>.</p>
+        <p class="ask-next"><a class="btn btn-ink" href="#workflow">Walk through a client file</a><button class="ask-again" type="button">Back to the form</button></p>
+      </div>
+    </div>
+    <div class="ask-m">
+      <p class="copy">We are working with CA firms in Mumbai as pilot partners. If you look after 50 or more client companies and want to see Books by Vakya on real papers, we would like to talk.</p>
+      <p class="copy ask-mail">Or write to <a class="mail" href="mailto:hello@vakya.site">hello@vakya.site</a>. We are in Mumbai.</p>
+    </div>
+  </div>
+</section>
+<nav class="nx" data-pg="home" aria-label="Next page"><div class="wrap"><a href="#how-it-works"><span>Next</span><b>How It Works</b></a></div></nav>
+<nav class="nx" data-pg="how-it-works" aria-label="Next page"><div class="wrap"><a href="#proof-and-security"><span>Next</span><b>Proof and Security</b></a></div></nav>
+<nav class="nx" data-pg="proof-and-security" aria-label="Next page"><div class="wrap"><a href="#pricing"><span>Next</span><b>Pricing</b></a></div></nav>
+<nav class="nx" data-pg="pricing" aria-label="Next page"><div class="wrap"><a href="#team"><span>Next</span><b>Team</b></a></div></nav>
+</main>
+
+<section class="mx" data-pg="home" id="mx-close" aria-label="Books by Vakya: closed, proved, and kept">
+<template shadowrootmode="open"><link rel="stylesheet" href="css/scenes.css"><link rel="stylesheet" href="css/scene-close.css">
+<div class="stage">
+  <div class="cl">
+    <svg class="cl-wm" viewBox="0 0 1600 640" role="img" aria-label="Books by Vakya">
+      <defs>
+        <linearGradient id="wmg" gradientUnits="userSpaceOnUse" x1="120" y1="0" x2="1480" y2="0">
+          <stop offset="0" style="stop-color:var(--e1)"/><stop offset=".36" style="stop-color:var(--e2)"/><stop offset=".68" style="stop-color:var(--e3)"/><stop offset="1" style="stop-color:var(--e4)"/>
+        </linearGradient>
+        <clipPath id="wmc"><text x="800" y="330" text-anchor="middle" font-size="360">Books</text><text x="800" y="520" text-anchor="middle" font-size="170">by Vakya</text></clipPath>
+      </defs>
+      <g clip-path="url(#wmc)"><g id="rules"></g><rect id="wmfill" x="0" y="0" width="1600" height="640" fill="url(#wmg)" opacity="0"/></g>
+      <path id="dr1" d="M300 572H1300" fill="none" stroke="url(#wmg)" stroke-width="7"/>
+      <path id="dr2" d="M300 596H1300" fill="none" stroke="url(#wmg)" stroke-width="7"/>
+    </svg>
+    <p class="cl-line">Closed, proved, and kept.</p>
+    <div class="cl-cta"><a class="cl-btn" href="#request-a-demo">Request a demo</a><a class="cl-btn line" href="mailto:hello@vakya.site">Write to us</a></div>
+  </div>
+  <button class="skip" type="button" aria-label="Skip this animation">Skip</button>
+  <div class="bar"></div>
+</div>
+</template>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>Books by Vakya is built by Vakya Intelligence Private Limited, Mumbai.</span>
+    <span class="foot-l"><a href="#security-page">Security</a><a href="mailto:hello@vakya.site">hello@vakya.site</a></span>
+    <span>© 2026 Vakya Intelligence Private Limited</span>
+  </div>
+</footer>
+
+<!-- THE SECURITY PAGE: opens over the site, so it also works when the site is one file -->
+<dialog class="secp" id="security-page" aria-labelledby="secp-title" data-lenis-prevent>
+  <div class="secp-bar"><button class="btn btn-line" type="button" id="secp-x"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M15.5 10h-11M9 4.5L3.5 10 9 15.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Back to the site</button></div>
+  <div class="secp-in">
+    <h2 id="secp-title">How We Look After Your Clients' Files.</h2>
+    <p class="secp-lead">You are answerable for what happens to your clients' papers. This page says what we do with them, in plain words. If anything is not clear, write to <a href="mailto:hello@vakya.site">hello@vakya.site</a>.</p>
+    <section><h3>Where Your Files Live</h3><div><p>Files are stored and worked on in India. They are encrypted while they travel and while they are stored. So are the backups.</p></div></section>
+    <section><h3>Who Can Open Them</h3><div><p>Your firm's space is separate from every other firm's. Inside your firm, you decide who opens which client. Logging in takes two steps, not just a password.</p></div></section>
+    <section><h3>What an AI Model Sees</h3><div><p>An AI model may help read a scan or make sense of a narration. Full PAN, GSTIN, Aadhaar and bank account numbers are taken out before anything is sent. Your files never train public AI.</p><p>AI does not decide what goes in the books. Written rules do.</p></div></section>
+    <section><h3>What We Never Ask For</h3><div><p>Your GST portal, income tax or net banking password. There is no box for it anywhere in the product. If someone asks for one in our name, it is not us.</p></div></section>
+    <section><h3>The Log</h3><div><p>Every upload, opening, change, approval and download is written down, with the name and the time. New lines can be added. Old ones cannot be changed, not even by us.</p></div></section>
+    <section><h3>If Something Goes Wrong</h3><div><p>If personal data leaks, we tell your firm without delay: what happened, which clients it touches and what we are doing about it. You will have the facts you need for your own notice.</p></div></section>
+    <section><h3>When You Leave</h3><div><p>Take everything with you: the entries, the documents and the log. We delete our copy within 30 days of your confirmation. If a law says something must be kept longer, we tell you what and for how long.</p></div></section>
+    <section><h3>The DPDP Act, in Plain Words</h3><div><p>The Digital Personal Data Protection Act, 2023 says how personal data must be handled in India. Its rules came out in November 2025, and the main duties start in May 2027.</p><div class="ta lab" role="table" aria-label="What the DPDP Act asks, and what you get from us">
+      <div class="ta-row" role="row"><div class="ta-h" role="columnheader">What the Act Asks</div><div class="ta-h ta-r" role="columnheader">What You Get from Us</div></div>
+      <div class="ta-row" role="row"><div class="ta-c" role="cell" data-l="What the Act Asks">A written contract with anyone who processes data for you.</div><div class="ta-c ta-r" role="cell" data-l="What You Get from Us"><svg class="tk" viewBox="0 0 32 26" aria-hidden="true"><path pathLength="100" d="M3 14.5c3 2.2 5.2 4.6 7.2 8.4C14 14 20.5 6.4 29 2.5"/></svg><span>An agreement with your firm, signed before the first file comes in.</span></div></div>
+      <div class="ta-row" role="row"><div class="ta-c" role="cell" data-l="What the Act Asks">Reasonable safeguards: encryption, access control, logs and backups.</div><div class="ta-c ta-r" role="cell" data-l="What You Get from Us"><svg class="tk" viewBox="0 0 32 26" aria-hidden="true"><path pathLength="100" d="M3 14.5c3 2.2 5.2 4.6 7.2 8.4C14 14 20.5 6.4 29 2.5"/></svg><span>All four, written into that agreement.</span></div></div>
+      <div class="ta-row" role="row"><div class="ta-c" role="cell" data-l="What the Act Asks">Quick notice if personal data ever leaks.</div><div class="ta-c ta-r" role="cell" data-l="What You Get from Us"><svg class="tk" viewBox="0 0 32 26" aria-hidden="true"><path pathLength="100" d="M3 14.5c3 2.2 5.2 4.6 7.2 8.4C14 14 20.5 6.4 29 2.5"/></svg><span>We tell your firm without delay, with the facts you need for your own notice.</span></div></div>
+      <div class="ta-row" role="row"><div class="ta-c" role="cell" data-l="What the Act Asks">Data erased when it is no longer needed, unless a law says to keep it.</div><div class="ta-c ta-r" role="cell" data-l="What You Get from Us"><svg class="tk" viewBox="0 0 32 26" aria-hidden="true"><path pathLength="100" d="M3 14.5c3 2.2 5.2 4.6 7.2 8.4C14 14 20.5 6.4 29 2.5"/></svg><span>Erased when you ask. What the law says to keep is kept, and you get a record of both.</span></div></div>
+    </div></div></section>
+    <section><h3>What We Do Not Claim</h3><div><p>We do not hold an outside security certificate today. When we do, it will be named here, with its date.</p></div></section>
+    <p class="secp-cta"><a class="btn btn-paper" href="mailto:hello@vakya.site?subject=A%20question%20about%20security">Ask us about security</a></p>
+  </div>
+</dialog>
+
+<script src="js/site.js"></script>
+<script src="js/arrive.js"></script>
+<script src="js/counts.js"></script>
+<script src="js/wires.js"></script>
+<script src="js/decoder.js"></script>
+<script src="js/decoder-box.js"></script>
+<script src="js/tick-marks.js"></script>
+<script src="js/due-dates.js"></script>
+<script src="js/due-dates-strip.js"></script>
+<script src="js/films.js"></script>
+
+<script src="js/theme.js"></script>
+<script src="js/cards.js"></script>
+<script src="js/letters.js"></script>
+<script src="js/request-a-demo.js"></script>
+<script src="js/security.js"></script>
+<!-- motion scenes -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/CustomEase.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/CustomWiggle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/DrawSVGPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/MorphSVGPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrambleTextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.30/dist/lenis.min.js"></script>
+<script src="js/pages.js"></script>
+<script src="js/scenes.js"></script>
+<script src="js/pictures.js"></script>
+<script src="js/scene-book.js"></script>
+<script src="js/scene-thread.js"></script>
+<script src="js/scene-close.js"></script>
+<script src="js/hover.js"></script>
+</body>
+</html>

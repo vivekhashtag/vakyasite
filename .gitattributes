@@ -1,0 +1,4 @@
+# the same bytes on every computer, so that what is checked here is what goes live
+* text=auto eol=lf
+*.mp4 binary
+*.webp binary

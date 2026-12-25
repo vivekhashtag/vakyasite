@@ -1,0 +1,88 @@
+/* What the mouse does: how it looks. What makes it move is in js/hover.js. */
+.fx-lamp,.fx-casts,.fx-pen,.fx-say > span + span{opacity:0}
+@media (hover:hover) and (pointer:fine){
+html{--fx-l:255,221,164;--fx-a:.1}
+html[data-theme="light"]{--fx-l:255,255,255;--fx-a:.62}
+.fx-lamp{position:fixed;left:-34rem;top:-34rem;width:68rem;height:68rem;border-radius:50%;z-index:-1;pointer-events:none;transition:opacity .9s ease;will-change:transform;
+  background:radial-gradient(closest-side,rgba(var(--fx-l),var(--fx-a)),rgba(var(--fx-l),calc(var(--fx-a)*.78)) 18%,rgba(var(--fx-l),calc(var(--fx-a)*.46)) 40%,rgba(var(--fx-l),calc(var(--fx-a)*.18)) 64%,rgba(var(--fx-l),calc(var(--fx-a)*.05)) 84%,transparent)}
+.fx-lamp.on{opacity:1}
+html[data-fx~="lamp"] .still{isolation:isolate}
+.fx-casts{position:absolute;inset:0;pointer-events:none;transition:opacity .7s ease}
+.fx-casts.b{z-index:-1}.fx-casts.on{opacity:1}
+html[data-fx~="lamp"] #p-what{overflow:clip visible}   
+.fx-casts i{position:absolute;box-shadow:0 0 28px 32px rgba(var(--shade-rgb),.55);will-change:transform}   
+:root[data-fx~="lamp"][data-fx]{--dust-2:color-mix(in srgb,var(--dust) 86%,var(--desk))}
+html[data-fx~="papers"]{--fx-up:0 1px 0 rgba(var(--shade-rgb),.2),0 38px 54px -24px rgba(var(--shade-rgb),.95),0 12px 18px -12px rgba(var(--shade-rgb),.55)}
+html[data-fx~="papers"] .hv.paper > .hv-glow{display:none}
+html[data-fx~="papers"] .hv:not(.paper){isolation:isolate}html[data-fx~="papers"] .hv:not(.paper) > .hv-glow{z-index:-1}   
+html[data-fx~="papers"] .hv.paper.in{border-color:transparent!important}
+html[data-fx~="papers"] .hv.paper.in:not(.fx-up){transform:none!important;box-shadow:none!important}
+html[data-fx~="papers"] .dec-paper.hv.paper.in:not(.fx-up){box-shadow:0 26px 50px -22px rgba(var(--shade-rgb),.65)!important}
+html[data-fx~="papers"] .fx-t.fx-t{transition:translate .42s var(--soft),rotate .42s var(--soft),transform .42s var(--soft),box-shadow .42s ease,opacity .35s ease,z-index 0s .3s!important}
+html[data-fx~="papers"] .fx-t.fx-up{translate:0 -8px!important;rotate:0deg!important;box-shadow:var(--fx-up)!important;transition-duration:.55s,.55s,.55s,.55s,.35s,0s!important;transition-delay:0s!important}
+html[data-fx~="papers"] .fx-t.fx-up:not(.held){transform:none!important}
+html[data-fx~="papers"] .held.fx-t.fx-t{transition:translate .42s var(--soft),rotate .42s var(--soft),box-shadow .42s ease!important}
+html[data-fx~="papers"] .card.on.fx-t.fx-up{box-shadow:0 0 0 2.5px var(--stamp-lt),var(--fx-up)!important}
+html[data-fx~="papers"] .fan .sheet.fx-up{z-index:6}
+@keyframes fx-tick{from{clip-path:inset(-20% 100% -20% -20%)}to{clip-path:inset(-20%)}}
+html[data-fx~="papers"] .fx-up :is(.ok svg,em svg,.tick){animation:fx-tick .5s cubic-bezier(.5,.1,.3,1) .16s backwards}
+.fx-say{display:inline-grid;white-space:nowrap}.fx-say > span{grid-area:1/1}
+.fx-say > span + span{color:var(--stamp-lt);translate:0 .5em}
+html:not(.fx-quiet) .fx-say > span{transition:opacity .28s ease,translate .5s var(--soft)}
+.fx-other > span:first-child{opacity:0;translate:0 -.5em}.fx-other > span + span{opacity:1;translate:none}
+html[data-fx~="proof"] .still .card > *{transition:opacity .35s ease}
+html[data-fx~="proof"] .still.fx-some .card:not(.on) > *{opacity:.3}
+html[data-fx~="proof"] .bs dl > div.fx-at{background:color-mix(in srgb,var(--stamp-lt) 34%,transparent)}
+html[data-fx~="proof"] .match.done [data-k] > *{transition:opacity .35s ease,background-color .35s ease,box-shadow .35s ease}
+html[data-fx~="proof"] .fx-one [data-k]:not(.fx-at) > *{opacity:.32}
+html[data-fx~="proof"] .fx-one .mc.fx-at b{background:rgba(var(--proved-rgb),.24);box-shadow:inset 0 0 0 1.5px var(--proved)}
+html[data-fx~="proof"] .flow-h :is(.gate,.wire,text,.held-card){transition:opacity .35s ease,stroke .3s ease,fill .3s ease}
+html[data-fx~="proof"] .flow-h .fx-at.gate,html[data-fx~="proof"] .flow-h .fx-at.wire{stroke:var(--stamp-lt)!important;stroke-width:2.2}
+html[data-fx~="proof"] .flow-h .fx-off{opacity:.38}
+html[data-fx~="proof"] .flow-h .p-ok{transition:opacity .3s ease}html[data-fx~="proof"] .flow-h[data-at] .p-ok{opacity:0}
+html[data-fx~="proof"] .flow-h[data-at] .held-card{fill:rgba(var(--stamp-lt-rgb),.2)}
+html[data-fx~="proof"] .post :is(.ev,tr){transition:opacity .3s ease,background-color .3s ease}
+html[data-fx~="proof"] .post tr.fx-at{background:rgba(var(--proved-rgb),.16)}   
+html[data-fx~="proof"] .post :is(.ev,.wz,.ez,.pz).fx-off{opacity:.3}
+html[data-fx~="proof"] .sd-paper .sd-ln{transition:opacity .35s ease}
+html[data-fx~="proof"] .sd-paper.fx-ids .sd-ln:not(:has(.sd-id)){opacity:.34}
+html[data-fx~="proof"] .sd-no{transition:background-color .35s ease}
+html[data-fx~="proof"] .sd-no.fx-lit{background:rgba(var(--stamp-lt-rgb),.14)}
+@keyframes fx-strike{from{transform:scaleX(0)}}
+html[data-fx~="proof"]:not(.fx-quiet) .sd-no.fx-lit s::after{animation:fx-strike .6s cubic-bezier(.5,.1,.2,1)}
+html{--mk-d:rgba(var(--chalk-rgb),.075);--mk-p:rgba(240,160,90,.27)}
+html[data-fx~="marker"] :is(.byhand li,.tside li,.sd-list > div,.ta-row > .ta-c,.fee-l li,.faq summary){position:relative;isolation:isolate}
+html[data-fx~="marker"] :is(.byhand li,.tside li,.sd-list > div,.ta-row > .ta-c,.fee-l li,.faq summary)::after{content:"";position:absolute;z-index:-1;inset:0 -.85rem;background:var(--mk-d);border-radius:4px 9px 5px 11px/9px 4px 10px 5px;transform:scaleX(0);transform-origin:0 50%;opacity:0;pointer-events:none;transition:opacity .28s ease,transform 0s .28s}
+html[data-fx~="marker"] .fee-l li{padding-block:.275rem;margin-block:-.275rem}html[data-fx~="marker"] .tside li{padding-block:.45rem;margin-block:-.45rem}
+html[data-fx~="marker"][data-fx] .fee-l li::after{background:var(--mk-p);inset:0 -.85rem 0 -.6rem}
+html[data-fx~="marker"][data-fx] .tside li::after{inset:.06rem -.85rem .06rem -.7rem}
+html[data-fx~="marker"] .ta-row > .ta-c:first-child::after{right:0;border-radius:4px 0 0 5px/9px 0 0 10px}
+html[data-fx~="marker"] .ta-row > .ta-r::after{left:0;border-radius:0 9px 5px 0/0 4px 10px 0}
+html[data-fx~="marker"] .faq details{overflow-x:visible;overflow-y:clip}
+html[data-fx~="marker"] .faq summary:focus-visible::after{transform:none;opacity:1}
+html.fx-m[data-fx~="marker"] :is(.byhand li,.tside li,.sd-list > div,.fee-l li,.faq summary):hover::after,html.fx-m[data-fx~="marker"] .ta-row:hover > .ta-c::after{transform:none;opacity:1;transition:opacity .1s ease .05s,transform .6s var(--soft) .05s}
+html.fx-m[data-fx~="marker"] .ta-row:hover > .ta-r::after{transition-delay:.2s}
+html[data-fx~="sign"] .sign-line > svg > path{stroke-dasharray:100 130}html[data-fx~="sign"].js .sign:not(.in) .sign-line > svg > path{stroke-dashoffset:100.2}
+.fx-pen{transition:opacity .22s ease}.fx-pen.on{opacity:1}
+.sign-line svg .fx-pen path{stroke-dasharray:none;stroke-dashoffset:0;transition:none}
+html[data-fx~="pictures"]:not(.fx-quiet) .still :is(.send,.file){will-change:translate}
+html[data-fx~="pictures"]:not(.fx-quiet) .film-box video{transition:scale 1.1s var(--soft)}
+html.fx-m[data-fx~="pictures"]:not(.fx-quiet) .film:not(.on) .film-box:hover video{scale:1.03}
+html[data-fx~="pictures"] .film-go{transition:background-color .2s,box-shadow .5s ease,transform .4s var(--soft)}
+html.fx-m[data-fx~="pictures"] .film-box:hover .film-go{box-shadow:0 18px 40px -14px rgba(2,22,26,.9),0 0 0 .5rem rgba(246,240,224,.2)}
+html[data-fx~="pictures"] .days.fx-t2 i{transition:opacity .2s ease}
+html[data-fx~="pictures"] .days.fx-count i{opacity:.16}html[data-fx~="pictures"] .days.fx-count i.fx-in{opacity:1}
+html[data-fx~="people"] .person{transition:opacity .45s ease .06s}
+html[data-fx~="people"]:not(.fx-quiet) .face .ph img{transition:transform 1.6s var(--soft) var(--d,0s),scale .9s var(--soft)}
+html[data-fx~="people"] .person h4{position:relative;width:fit-content}
+html[data-fx~="people"] .person h4::after{content:"";position:absolute;left:0;right:0;bottom:-.14em;height:2px;border-radius:2px;background:var(--stamp-lt);transform:scaleX(0);transform-origin:0 50%;transition:transform .55s var(--soft)}
+html.fx-m[data-fx~="people"]:not(.fx-quiet) .person:hover .ph img{scale:1.045}
+html.fx-m[data-fx~="people"] .person:hover h4::after{transform:none}
+html.fx-m[data-fx~="people"] :is(.people,.experts ul):has(> .person:hover) > .person:not(:hover){opacity:.72}
+html[data-fx~="buttons"] .btn{position:relative}
+html[data-fx~="buttons"] .btn::after{content:"";position:absolute;left:1.35rem;right:1.35rem;bottom:.42rem;height:4px;border:solid currentColor;border-width:1.5px 0;opacity:.8;transform:scaleX(0);transform-origin:100% 50%;transition:transform .45s var(--soft);pointer-events:none}
+html[data-fx~="buttons"] .btn:is(:focus-visible):not([disabled])::after,html.fx-m[data-fx~="buttons"] .btn:hover:not([disabled])::after{transform:none;transform-origin:0 50%;transition-duration:.6s}
+}
+.fx-quiet :is(.byhand li,.tside li,.sd-list > div,.ta-c,.fee-l li,.faq summary,.person h4,.btn)::after{transition:none!important}
+.fx-quiet .fx-up :is(.ok svg,em svg,.tick){animation:none!important}
+.fx-quiet .fx-say > span{translate:none!important}

@@ -1,0 +1,2 @@
+/* The closing name: a little smaller on a short screen, so the header never touches it at the foot of the page. */
+.cl-wm{width:min(1100px,94vw,calc((100vh - 378px) * 2.5))}

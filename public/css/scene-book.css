@@ -1,0 +1,6 @@
+/* The red book: one clean sheet for each month (js/scene-book.js), with a shade that runs over it while it turns. */
+.flat>.c>u{position:absolute;inset:0;opacity:0;pointer-events:none}
+.flat>.c.fr>u{background:linear-gradient(90deg,rgba(var(--shade-rgb),.62),rgba(var(--shade-rgb),.2) 34%,rgba(var(--shade-rgb),.05) 62%,rgba(var(--shade-rgb),.3))}
+.flat>.c.bk>u{background:linear-gradient(270deg,rgba(var(--shade-rgb),.62),rgba(var(--shade-rgb),.2) 34%,rgba(var(--shade-rgb),.05) 62%,rgba(var(--shade-rgb),.3))}
+/* each sheet already names its month, so the big name behind the book is left out */
+.monthbig{display:none}
